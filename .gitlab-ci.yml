@@ -1,0 +1,21 @@
+stages: [test]
+
+tokenizer:smoke:
+  image: python:3.11-slim
+  stage: test
+  script:
+    - pip install tokenizers==0.19.1 transformers==4.44.2
+    - python - <<'PY'
+from tokenizers import Tokenizer
+import re
+tok = Tokenizer.from_file("configs/babylm_bpe_8k.json")
+s = "Hello lower world! 🚀 Numbers: 12345."
+enc = tok.encode(s)
+assert "<unk>" not in enc.tokens, "Found <unk>"
+assert tok.decode(enc.ids) == s, "Round-trip failed"
+def words_in(t): return len(re.findall(r"\S+", t))
+sample = ["This is a short line.", "Dialogue-ish: yeah?", "Numbers 12345"]
+ppw = sum(len(tok.encode(x, add_special_tokens=False).ids) for x in sample) / \
+      sum(max(words_in(x),1) for x in sample)
+print("ppw=", round(ppw,3))
+PY
