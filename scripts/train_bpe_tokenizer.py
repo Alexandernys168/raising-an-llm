@@ -9,6 +9,7 @@ from tokenizers.normalizers import NFKC, Sequence as NormSeq
 from tokenizers.pre_tokenizers import ByteLevel
 from tokenizers.trainers import BpeTrainer
 from tokenizers.processors import TemplateProcessing
+from tokenizers.decoders import ByteLevel as ByteLevelDecoder
 
 
 def iter_lines(paths: List[Path], max_docs: int | None = None) -> Iterable[str]:
@@ -49,7 +50,7 @@ def main():
     tok = Tokenizer(BPE(unk_token="<unk>", byte_fallback=True))
     tok.normalizer = NormSeq([NFKC()])
     tok.pre_tokenizer = ByteLevel(add_prefix_space=False)
-    tok.decoder = ByteLevel()
+    tok.decoder = ByteLevelDecoder()
 
     trainer = BpeTrainer(
         vocab_size=args.vocab_size,

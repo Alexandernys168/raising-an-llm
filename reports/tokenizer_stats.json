@@ -1,0 +1,15 @@
+{
+  "tokenizer_path": "C:\\Users\\alexa\\OneDrive - Linköpings universitet\\Courses\\TDDE19 - Advanced Project Course - AI\\project\\raising-an-llm\\configs\\babylm_bpe_8k.json",
+  "roundtrip_ok": true,
+  "contains_unk_in_roundtrip_sample": false,
+  "avg_pieces_per_word": 1.534,
+  "by_source": {
+    "bnc_spoken": 1.345,
+    "childes": 1.961,
+    "gutenberg": 1.442,
+    "open_subtitles": 1.539,
+    "simple_wiki": 1.656,
+    "switchboard": 1.618
+  },
+  "max_docs_per_file": 100000
+}
