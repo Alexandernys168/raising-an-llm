@@ -344,15 +344,6 @@ class ModelArgs:
             if not isinstance(self.model_config, LlamaConfig):
                 raise ValueError("HyperCloning initialization is currently only supported for the Llama architecture")
 
-            if (
-                self.model_config.tie_word_embeddings
-                and self.model_config.lm_head_normalization_factor
-                != self.init_method.embedding_dimension_cloning_factor
-            ):
-                raise ValueError(
-                    f"lm_head_normalization_factor ({self.model_config.lm_head_normalization_factor}) must match embedding_dimension_cloning_factor ({self.init_method.embedding_dimension_cloning_factor}) when tie_word_embeddings is `true`"
-                )
-
         # if self.model_config.max_position_embeddings is None:
         #     self.model_config.max_position_embeddings = 0
 
