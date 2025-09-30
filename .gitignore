@@ -7,6 +7,6 @@ __pycache__/
 # If you meant ".ache" instead:
 .ache/
 **/.ache/
-.safetensors
-.pth
-.pth
+*.safetensors
+*.pth
+*.pt
