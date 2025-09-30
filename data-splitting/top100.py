@@ -9,7 +9,7 @@ def parse_args():
     ap = argparse.ArgumentParser()
     ap.add_argument("--in", dest="inp", required=True, help="Input CSV (from your scoring run)")
     ap.add_argument("--metric", default="ppl_ensemble", help="Column to sort by (default: ppl_ensemble)")
-    ap.add_argument("--k", type=int, default=100, help="How many to show/save for each side (default: 100)")
+    ap.add_argument("--k", type=int, default=1000, help="How many to show/save for each side (default: 100)")
     ap.add_argument("--outbase", default="baby10m", help="Prefix for output files")
     return ap.parse_args()
 
@@ -41,12 +41,12 @@ def main():
     easiest = df_sorted.tail(k).iloc[::-1].copy()  # easiest in ascending order
 
     # Print Top-K hardest
-    print(f"\n=== Top {k} hardest by {metric} (hardest → less hard) ===\n")
-    for i, row in hardest.iterrows():
-        pid = row.get("idx", i)
-        src = row.get("source", "")
-        txt = preview(row.get("text", ""))
-        print(f"{len(hardest)- (len(hardest)-hardest.index.get_loc(i)) + 1:3d}. id={pid}  {metric}={row[metric]:.6f}  {('['+src+'] ') if isinstance(src, str) and src else ''}{txt}")
+    #print(f"\n=== Top {k} hardest by {metric} (hardest → less hard) ===\n")
+    #for i, row in hardest.iterrows():
+    #    pid = row.get("idx", i)
+    #    src = row.get("source", "")
+    #    txt = preview(row.get("text", ""))
+    #    print(f"{len(hardest)- (len(hardest)-hardest.index.get_loc(i)) + 1:3d}. id={pid}  {metric}={row[metric]:.6f}  {('['+src+'] ') if isinstance(src, str) and src else ''}{txt}")
 
     # Print Top-K easiest
     print(f"\n=== Top {k} easiest by {metric} (easiest → less easy) ===\n")
