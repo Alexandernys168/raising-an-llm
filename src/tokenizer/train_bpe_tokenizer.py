@@ -11,6 +11,7 @@ from tokenizers.trainers import BpeTrainer
 from tokenizers.processors import TemplateProcessing
 from tokenizers.decoders import ByteLevel as ByteLevelDecoder
 
+from transformers import PreTrainedTokenizerFast
 
 def iter_lines(paths: List[Path], max_docs: int | None = None) -> Iterable[str]:
     count = 0
@@ -33,7 +34,7 @@ def main():
     ap.add_argument("--vocab-size", type=int, default=8192)
     ap.add_argument("--max-docs", type=int, default=None,
                     help="Valfritt: begränsa antal rader för snabbtest")
-    ap.add_argument("--out", required=True, help="Sökväg till HF Tokenizers JSON som ska sparas")
+    ap.add_argument("--out", required=True, help="Sökväg till HF Tokenizers mapp som ska sparas")
     args = ap.parse_args()
 
     # expandera globbar
@@ -71,7 +72,11 @@ def main():
 
     out_path = Path(args.out)
     out_path.parent.mkdir(parents=True, exist_ok=True)
-    tok.save(str(out_path))
+
+    pretrained = PreTrainedTokenizerFast(tokenizer_object=tok,
+                                         bos_token="<bos>",
+                                         eos_token="<eos>")
+    pretrained.save_pretrained(str(out_path))
     print(f"Saved tokenizer to {out_path}")
 
 
