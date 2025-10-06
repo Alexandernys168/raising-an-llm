@@ -1,0 +1,7 @@
+{
+  "tokenizer_json": "/content/configs/babylm_bpe_8k.json",
+  "unk_token": "<unk>",
+  "bos_token": "<bos>",
+  "eos_token": "<eos>",
+  "pad_token": "<pad>"
+}
