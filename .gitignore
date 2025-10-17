@@ -52,6 +52,7 @@ experiments/.backup/
 experiments/output/
 
 # Data directories
+data/*
 data/babylm/*
 data/tokenizer_train/*
 data/evaluation/*
@@ -66,3 +67,6 @@ tokenizer/reports/*
 experiments/train/runs/
 **/checkpoint-*/
 **/runs/
+
+# V-envs
+venv/
