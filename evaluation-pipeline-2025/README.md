@@ -2,6 +2,36 @@
 
 ![BabyLM Challenge](assets/babylm.png)
 
+
+## Quick guide how to run evaluation pipeline
+### Running Python scripts
+
+#### Fast Eval: evaluates blimp_fast, ewok_fast, wug_adj_nominalization, wug_past_tense
+python run_fast_eval.py
+
+#### Full Eval: evaluates blimp_filtered, wug_adj_nominalization, wug_past_tense
+python run_full_eval.py
+
+### Running directly from the terminal
+
+#### Fast Eval
+python -m evaluation_pipeline.sentence_zero_shot.run \
+    --data_path evaluation_data/fast_eval/blimp_fast \
+    --task blimp \
+    --model_path_or_name (model_name ex gpt2) \
+    --backend causal \
+    --output_dir results_fast_eval \
+    --save_predictions
+
+#### Full Eval
+python -m evaluation_pipeline.sentence_zero_shot.run \
+    --data_path evaluation_data/full_eval/blimp_filtered \
+    --task blimp \
+    --model_path_or_name (model_name ex gpt2) \
+    --backend causal \
+    --output_dir results_full_eval \
+    --save_predictions
+
 ## Overview
 
 This code provides the backend for the BabyLM Challenge's evaluation pipeline. This year we decided to implement it from scratch. It currently supports 3 different evaluation types: fine-tuning (sequence), sentence-level zero-shot logit calculations, and word level logit calculations (although the last one is implemented for a specific task).

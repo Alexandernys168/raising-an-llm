@@ -178,6 +178,8 @@ data/
 # Results
 *_results/
 #*results/
+*results_fast_eval/
+*results_full_eval/
 
 # Models
 *models/
