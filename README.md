@@ -10,30 +10,43 @@
 
 ## Installation instruction
 
-TODO
+This project assumes you have [uv](https://docs.astral.sh/uv/) installed. Please refer to the linked page for how to install it if you don't already have it.
 
+Download text_data.zip from the [BabyLM 2025 challenge](https://osf.io/ryjfm/files) and put the file in the project root.
 
 ## Usage
 
-TODO: Detailed instructions
+If all you want is to train a model, run the following script from the project root:
 
-First you need to build the Dockerfile:
+```
+./src/training/train.sh nanotron_liunlp/examples/hypercloning/model1.yaml
+```
 
-`docker build ./ -t liunlp`
+Where the second parameter denotes the model you wish to train. After performing the installation instructions, this script extracts the training data, trains a tokenizer, builds a docker container for training models and runs the container with the specified model config.
+
+Note that if you want to cancel the training after it has started, running Ctrl-C in the terminal will only detach you from the docker container, but not stop the running process. To stop the training, run `docker container ls` to find the running process and stop it with `docker container stop`.
+
+### Detailed usage instructions
+
+If you want to jump into the docker container and work in it manually, first make sure that you have built the container:
+
+```
+pushd docker/training
+docker build ./ -t liunlp
+popd
+```
 
 Then you can use the image to run torchrun commands:
 
-`docker run --gpus all -v ./nanotron_liunlp:/root/nanotron_liunlp:z liunlp:latest torchrun --nproc_per_node=1 run_train.py --config-file examples/config_liunlp.yaml`
+```
+docker run --gpus all -v ./:/root/raising-an-llm:z liunlp:latest torchrun --nproc_per_node=1 nanotron_liunlp/run_train.py --config-file nanotron_liunlp/examples/config_liunlp.yaml
+```
 
-alternatively:
+Alternatively, if you want to enter a shell inside the container, run the following:
 
-`docker run -it --gpus all -v ./nanotron_liunlp:/root/nanotron_liunlp:z liunlp:latest bash`
-
-`torchrun --nproc_per_node=1 run_train.py --config-file examples/config_liunlp.yaml`
-
-Do not forget to make nvidia accessible from docker image:
-`https://docs.docker.com/engine/containers/resource_constraints/#access-an-nvidia-gpu`
-
+```
+docker run -it --gpus all -v ./:/root/raising-an-llm:z liunlp:latest bash
+```
 
 ## License
 The project is licensed under the MIT license (https://opensource.org/license/mit).

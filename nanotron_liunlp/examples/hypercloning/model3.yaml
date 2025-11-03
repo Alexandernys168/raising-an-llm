@@ -161,7 +161,7 @@ profiler:
   profiler_export_path: ./tb_logs/fix/
 tokenizer:
   tokenizer_max_length: null
-  tokenizer_name_or_path: ./10m/tokenizer/
+  tokenizer_name_or_path: ./tokenizer/artifacts/
   tokenizer_revision: null
 tokens:
   batch_accumulation_per_replica: 1

@@ -70,3 +70,7 @@ experiments/train/runs/
 
 # V-envs
 venv/
+
+# BabyLM data
+text_data.zip
+text_data/
