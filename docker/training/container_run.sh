@@ -4,7 +4,9 @@ set -euo pipefail
 
 source /root/.local/bin/env
 
-cd /root/nanotron_liunlp
+cd /root/raising-an-llm
+pushd nanotron_liunlp
 uv pip install --system -e .
+popd
 
 "$@"
