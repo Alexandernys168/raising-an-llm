@@ -108,6 +108,7 @@ class PretrainDatasetsArgs:
     dataset_processing_num_proc_per_process: Optional[int] = 1
     dataset_overwrite_cache: Optional[bool] = False
     text_column_name: Optional[str] = None
+    filter_args: Optional[dict] = None
 
     def __post_init__(self):
         if self.text_column_name is None:
