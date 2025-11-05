@@ -1,0 +1,26 @@
+Bootstrap: docker
+From: continuumio/miniconda3:latest
+#From: continuumio/miniconda3:23.10.0-1
+
+%files
+    requirements.txt
+
+%post
+
+apt-get update
+apt-get install -y build-essential python3-dev
+
+export CC=/usr/bin/gcc
+export CXX=/usr/bin/g++
+
+/opt/conda/bin/conda install pytorch torchvision torchaudio pytorch-cuda=12.1 -c pytorch-nightly -c nvidia
+
+# Install dependencies from pip
+pip install --upgrade pip
+pip install transformers
+pip install accelerate
+pip install -i https://pypi.org/simple/ bitsandbytes
+pip install llama-cpp-python
+pip install peft
+pip install trl
+pip install datasets
