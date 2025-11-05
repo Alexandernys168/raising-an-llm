@@ -14,6 +14,7 @@ This guide covers how to set up and run training jobs on the Alvis cluster at C3
 
 1. **Alvis account** with access to the project
    - Default account: `NAISS2024-22-632`
+   - Default NOBACKUP: `/mimer/NOBACKUP/groups/modular-llm/raising-an-llm-tdde19`
    - Modify in `setup_alvis.sh` if different
 
 2. **SSH access** to Alvis:
@@ -43,7 +44,7 @@ Upload your training data to NOBACKUP (replace with your actual NOBACKUP path):
 ```bash
 # Upload training data
 scp text_data.zip \
-  <your-cid>@alvis.c3se.chalmers.se:/mimer/NOBACKUP/groups/oskho10-nlp/mathias-ai-academy/raising-an-llm/data/
+  <your-cid>@alvis.c3se.chalmers.se:/mimer/NOBACKUP/groups/modular-llm/raising-an-llm-tdde19/data/
 ```
 
 ### 3. Run Setup Script
@@ -82,7 +83,7 @@ Alvis has different storage areas with different purposes:
 - **Size**: Large (project-dependent)
 - **Use for**: Datasets, checkpoints, logs, containers
 - **Backed up**: No (hence the name)
-- **Location**: `/mimer/NOBACKUP/groups/oskho10-nlp/mathias-ai-academy/raising-an-llm`
+- **Location**: `/mimer/NOBACKUP/groups/modular-llm/raising-an-llm-tdde19`
 
 ### Project Structure After Setup
 
@@ -125,10 +126,10 @@ cd ~/raising-an-llm
 # Basic training job
 python nanotron_liunlp/slurm_launcher.py \
   --run my_experiment \
-  --dataset-folder /mimer/NOBACKUP/groups/oskho10-nlp/mathias-ai-academy/raising-an-llm/data/text_data/train_10M \
-  --tokenizer /mimer/NOBACKUP/groups/oskho10-nlp/mathias-ai-academy/raising-an-llm/tokenizer \
-  --apptainer_image /mimer/NOBACKUP/groups/oskho10-nlp/mathias-ai-academy/raising-an-llm/containers/training-env.sif \
-  --checkpoints-path /mimer/NOBACKUP/groups/oskho10-nlp/mathias-ai-academy/raising-an-llm/checkpoints \
+  --dataset-folder /mimer/NOBACKUP/groups/modular-llm/raising-an-llm-tdde19/data/text_data/train_10M \
+  --tokenizer /mimer/NOBACKUP/groups/modular-llm/raising-an-llm-tdde19/tokenizer \
+  --apptainer_image /mimer/NOBACKUP/groups/modular-llm/raising-an-llm-tdde19/containers/training-env.sif \
+  --checkpoints-path /mimer/NOBACKUP/groups/modular-llm/raising-an-llm-tdde19/checkpoints \
   --model custom \
   --gpus_per_node 3 \
   --time_limit 0-02:00:00
@@ -160,8 +161,8 @@ python nanotron_liunlp/slurm_launcher.py \
 python nanotron_liunlp/slurm_launcher.py \
   --run small_experiment_160m \
   --model 160m \
-  --dataset-folder /mimer/NOBACKUP/groups/oskho10-nlp/mathias-ai-academy/raising-an-llm/data/text_data/train_10M \
-  --tokenizer /mimer/NOBACKUP/groups/oskho10-nlp/mathias-ai-academy/raising-an-llm/tokenizer \
+  --dataset-folder /mimer/NOBACKUP/groups/modular-llm/raising-an-llm-tdde19/data/text_data/train_10M \
+  --tokenizer /mimer/NOBACKUP/groups/modular-llm/raising-an-llm-tdde19/tokenizer \
   --apptainer_image src/alvis/pixel-env.sif \
   --steps 5000 \
   --gpus_per_node 3 \
@@ -242,7 +243,7 @@ scancel <job_id>
 Checkpoints are automatically saved to the NOBACKUP directory:
 
 ```
-/mimer/NOBACKUP/.../raising-an-llm/checkpoints/<run_name>/
+/mimer/NOBACKUP/groups/modular-llm/raising-an-llm-tdde19/checkpoints/<run_name>/
 ```
 
 Configure checkpoint saving:
