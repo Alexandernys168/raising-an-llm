@@ -20,8 +20,8 @@ set -euo pipefail
 # ============================================================================
 
 # Default NOBACKUP path - override with --nobackup-path
-NOBACKUP_BASE="${NOBACKUP_PATH:-/mimer/NOBACKUP/groups/oskho10-nlp/mathias-ai-academy}"
-PROJECT_NAME="raising-an-llm"
+NOBACKUP_BASE="${NOBACKUP_PATH:-/mimer/NOBACKUP/groups/modular-llm}"
+PROJECT_NAME="raising-an-llm-tdde19"
 
 # Parse command line arguments
 while [[ $# -gt 0 ]]; do
