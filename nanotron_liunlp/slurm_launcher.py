@@ -90,8 +90,9 @@ def parse_args():
 
     # Slurm job configuration
     slurm_group = parser.add_argument_group("Slurm Configuration")
-    slurm_group.add_argument("--gpus_per_node", type=int, default=8, help="Number of GPUs per node")
-    slurm_group.add_argument("--partition", type=str, default="hopper-prod", help="Slurm partition to use")
+    slurm_group.add_argument("--gpus_per_node", type=int, default=3, help="Number of GPUs per node")
+    slurm_group.add_argument("--partition", type=str, default="alvis", help="Slurm partition to use")
+    slurm_group.add_argument("--account", type=str, default="NAISS2024-22-632", help="Slurm account to use")
     slurm_group.add_argument("--qos", type=str, default="normal", help="Slurm QOS to use")
     slurm_group.add_argument("--time_limit", type=str, default=None, help="Time limit for the job (HH:MM:SS)")
     slurm_group.add_argument("--email", type=str, default=None, help="Email for job notifications")
@@ -99,6 +100,9 @@ def parse_args():
     slurm_group.add_argument("--pre_launch_commands", type=str, default="", help="Commands to run before job launch")
     slurm_group.add_argument("--extra_env", type=str, default="", help="Additional environment variables")
     slurm_group.add_argument("--bench", type=str, default="", help="Benchmark csv path")
+    slurm_group.add_argument("--apptainer_image", type=str, default="pixel-env.sif", help="Path to apptainer/singularity image")
+    slurm_group.add_argument("--gpu_type", type=str, default="A100", help="GPU type for Alvis (A100, A40, etc.)")
+    slurm_group.add_argument("--constraint", type=str, default="MEM512", help="Memory constraint for nodes")
 
     # Config file
     parser.add_argument(
@@ -149,6 +153,7 @@ def parse_args():
     # Dataset configuration
     data_group = parser.add_argument_group("Dataset Configuration")
     data_group.add_argument("--dataset", type=str, default=None, help="Hugging Face dataset name or path")
+    data_group.add_argument("--dataset-folder", type=str, default=None, help="Path to Nanoset dataset folder")
     data_group.add_argument("--text-column", type=str, default="text", help="Column name for text in the dataset")
     data_group.add_argument(
         "--tokenizer", type=str, default="robot-test/dummy-tokenizer-wordlevel", help="Tokenizer name or path"
@@ -381,26 +386,26 @@ def create_nanotron_config(args) -> Config:
     )
 
     # Configure datasets
+    if args.dataset_folder:
+        # Use Nanoset dataset
+        dataset_config = NanosetDatasetsArgs(
+            dataset_folder=args.dataset_folder,
+        )
+    elif args.dataset:
+        # Use HuggingFace pretrain dataset
+        dataset_config = PretrainDatasetsArgs(
+            hf_dataset_or_datasets=args.dataset,
+            text_column_name=args.text_column,
+        )
+    else:
+        raise ValueError("Either --dataset-folder or --dataset must be specified")
+
     data_stages = [
         DatasetStageArgs(
             name="Stable Training Stage",
             start_training_step=1,
             data=DataArgs(
-                # For pretraining:
-                # dataset=PretrainDatasetsArgs(
-                #     hf_dataset_or_datasets=args.dataset,
-                #     text_column_name=args.text_column,
-                # ),
-                # When using a Nanoset, we need to specify the vocab size of the tokenizer used to tokenize the dataset or larger
-                dataset=NanosetDatasetsArgs(
-                    dataset_folder="/fsx/loubna/tokenized_for_exps/mcf-dataset",  # 1.4T tokens
-                ),
-                # For SFT (uncomment to use):
-                # dataset=SFTDatasetsArgs(
-                #     hf_dataset_or_datasets=args.dataset,
-                #     hf_dataset_splits="train",
-                #     debug_max_samples=1000,
-                # ),
+                dataset=dataset_config,
                 seed=args.seed,
             ),
         ),
@@ -472,14 +477,16 @@ def create_slurm_script(
 
     script = f"""#!/bin/bash
 #SBATCH --job-name={args.run}
+#SBATCH -A {args.account}
 #SBATCH --nodes={nodes}
 #SBATCH --ntasks-per-node=1          # crucial - only 1 task per dist per node!
 #SBATCH --cpus-per-task=60         # CPU cores per task
 #SBATCH --exclusive               # Exclusive use of nodes
-#SBATCH --gpus-per-node={gpus_per_node}
+#SBATCH --gpus-per-node={args.gpu_type}:{gpus_per_node}
 #SBATCH --partition={args.partition}
 #SBATCH --output={logs_path}/{timestamp}-%x-%j.out
 #SBATCH --qos={args.qos}
+#SBATCH --constraint={args.constraint}
 #SBATCH --wait-all-nodes=1        # fail if any node is not ready
 {f"#SBATCH --time={args.time_limit}" if args.time_limit else ""}
 """
@@ -510,6 +517,20 @@ export COUNT_NODE=`scontrol show hostnames "$SLURM_JOB_NODELIST" | wc -l`
 
 export TMPDIR={args.tmp_dir}
 export CUDA_DEVICE_MAX_CONNECTIONS=1
+
+# Set up environment variables for HuggingFace and transformers cache
+export HF_HOME="$TMPDIR/huggingface_home"
+export TRANSFORMERS_CACHE="$TMPDIR/transformers_cache"
+export PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
+
+# Ensure directories exist
+mkdir -p $HF_HOME
+mkdir -p $TRANSFORMERS_CACHE
+
+echo "Environment directories set:"
+echo "HF_HOME is set to $HF_HOME"
+echo "TRANSFORMERS_CACHE is set to $TRANSFORMERS_CACHE"
+
 {args.extra_env}
 
 echo "Running on $COUNT_NODE nodes: $HOSTNAMES"
@@ -535,12 +556,13 @@ export WORLD_SIZE=$(($NNODES * $GPUS_PER_NODE))
 
 CMD="{run_train_script} --config-file {config_path}"
 
-# echo nvcc version and assert we use cuda 12.4
+# echo nvcc version
 echo "NVCC version: $(nvcc --version)"
-if ! nvcc --version | grep -q "12.4"; then
-    echo "ERROR: CUDA 12.4 is required to avoid dataloader issues"
-    exit 1
-fi
+# Note: Uncomment below if specific CUDA version is required
+# if ! nvcc --version | grep -q "12.4"; then
+#     echo "ERROR: CUDA 12.4 is required to avoid dataloader issues"
+#     exit 1
+# fi
 
 # Log system information
 echo "PyTorch version: $(python -c 'import torch; print(torch.__version__)')"
@@ -579,7 +601,7 @@ LAUNCHER="torchrun \\
 
 {args.pre_launch_commands}
 
-srun -u bash -c "$LAUNCHER $CMD"
+srun apptainer exec --nv {args.apptainer_image} bash -c "$LAUNCHER $CMD"
 
 echo "END TIME: $(date)"
 end=$(date +%s)
