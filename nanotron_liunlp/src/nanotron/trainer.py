@@ -829,7 +829,7 @@ class DistributedTrainer:
             LogItem("model_tflops_per_gpu", model_tflops, "human_format"),  # , ".2f"),
             # LogItem("hardware_tflops_per_gpu", hardware_tflops, "human_format"),  # , ".2f"),
             LogItem("eta", str(datetime.timedelta(seconds=eta_seconds))),
-            LogItem("total_tflops_per_gpu", total_tflops, "human_format"),
+            LogItem("total_tflops_per_gpu", total_tflops, ".2f"),
             
         ]
 
