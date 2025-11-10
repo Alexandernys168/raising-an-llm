@@ -16,7 +16,17 @@ Download text_data.zip from the [BabyLM 2025 challenge](https://osf.io/ryjfm/fil
 
 ## Usage
 
-If all you want is to train a model, run the following script from the project root:
+Before training you need to setup access tokens for Huggingface so you can access our datasets. Using read-only tokens should work fine. Optionally you can also setup API keys for Weights&Biases so you can get informative plots from your training runs. Once you have the tokens, create an `env.list` file in the project root that looks like following:
+
+```
+HF_TOKEN=your_huggingface_token
+
+# Uncomment either of these lines depending on if you want W&B integration or not:
+# WANDB_API_KEY=your_wandb_api_key
+# WANDB_MODE=disabled
+```
+
+Once you have done the above steps, run the following script from the project root in order to start training a model:
 
 ```
 ./src/training/train.sh nanotron_liunlp/examples/hypercloning/model1.yaml
@@ -39,13 +49,13 @@ popd
 Then you can use the image to run torchrun commands:
 
 ```
-docker run --gpus all -v ./:/root/raising-an-llm:z liunlp:latest torchrun --nproc_per_node=1 nanotron_liunlp/run_train.py --config-file nanotron_liunlp/examples/config_liunlp.yaml
+docker run --env-file env.list --gpus all -v ./:/root/raising-an-llm:z liunlp:latest torchrun --nproc_per_node=1 nanotron_liunlp/run_train.py --config-file nanotron_liunlp/examples/config_liunlp.yaml
 ```
 
 Alternatively, if you want to enter a shell inside the container, run the following:
 
 ```
-docker run -it --gpus all -v ./:/root/raising-an-llm:z liunlp:latest bash
+docker run -it --env-file env.list --gpus all -v ./:/root/raising-an-llm:z liunlp:latest bash
 ```
 
 ## License
