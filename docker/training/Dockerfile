@@ -3,7 +3,6 @@ FROM pytorch/pytorch:2.8.0-cuda12.9-cudnn9-devel
 WORKDIR /root
 
 ENV CUDA_DEVICE_MAX_CONNECTIONS=1
-ENV WANDB_MODE=disabled
 
 RUN apt update
 RUN apt install -y curl

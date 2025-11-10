@@ -43,4 +43,9 @@ popd
 
 # Run docker container with the specified .yaml file
 
-docker run --gpus all -v ./:/root/raising-an-llm:z liunlp:latest torchrun --nproc_per_node=1 nanotron_liunlp/run_train.py --config-file $1
+docker run \
+    --env-file env.list \
+    --gpus all \
+    -v ./:/root/raising-an-llm:z \
+    liunlp:latest \
+    torchrun --nproc_per_node=1 nanotron_liunlp/run_train.py --config-file $1
