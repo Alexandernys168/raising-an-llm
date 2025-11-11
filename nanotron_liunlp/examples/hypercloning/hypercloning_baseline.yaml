@@ -1,3 +1,5 @@
+## This baseline was built to somewhat represent the winning
+## contribution of the 2023 BabyLM challenge.
 checkpoints:
   checkpoint_interval: 2000
   checkpoints_path: checkpoints
