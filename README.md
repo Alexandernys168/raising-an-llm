@@ -36,6 +36,12 @@ Where the second parameter denotes the model you wish to train. After performing
 
 Note that if you want to cancel the training after it has started, running Ctrl-C in the terminal will only detach you from the docker container, but not stop the running process. To stop the training, run `docker container ls` to find the running process and stop it with `docker container stop`.
 
+If you later want to run the trained model in the evaluation pipeline, you first need to convert the trained checkpoints from nanotron format to huggingface format. To do so just run the following script:
+
+```
+./src/training/convert.sh <checkpoint path> <save path>
+```
+
 ### Detailed usage instructions
 
 If you want to jump into the docker container and work in it manually, first make sure that you have built the container:
