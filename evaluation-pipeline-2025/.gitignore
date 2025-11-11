@@ -173,11 +173,13 @@ cython_debug/
 # Data
 */data/
 data/
-evaluation_data/
+#evaluation_data/
 
 # Results
 *_results/
-*results/
+#*results/
+*results_fast_eval/
+*results_full_eval/
 
 # Models
 *models/
