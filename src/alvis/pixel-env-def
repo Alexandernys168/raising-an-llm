@@ -1,10 +1,6 @@
 Bootstrap: docker
 From: continuumio/miniconda3:latest
 
-%files
-    ../../requirements.txt /tmp/requirements.txt
-    ../../nanotron_liunlp /tmp/nanotron_liunlp
-
 %post
 
 apt-get update
@@ -22,21 +18,18 @@ export CXX=/usr/bin/g++
 # Install PyTorch with CUDA support
 /opt/conda/bin/conda install -n pytorch -y pytorch torchvision torchaudio pytorch-cuda=12.1 -c pytorch -c nvidia
 
-# Install project requirements (tokenizers, transformers, datasets)
-/opt/conda/bin/conda run -n pytorch pip install -r /tmp/requirements.txt
+# Install core dependencies
+/opt/conda/bin/conda run -n pytorch pip install tokenizers datasets transformers
 
-# Install nanotron from local copy
-/opt/conda/bin/conda run -n pytorch pip install /tmp/nanotron_liunlp
+# Install nanotron from GitHub (fork used in project)
+/opt/conda/bin/conda run -n pytorch pip install git+https://github.com/huggingface/nanotron.git
 
-# Install nanotron optional dependencies for nanosets
-/opt/conda/bin/conda run -n pytorch pip install transformers numba
+# Install nanotron optional dependencies
+/opt/conda/bin/conda run -n pytorch pip install numba
 /opt/conda/bin/conda run -n pytorch pip install git+https://github.com/huggingface/datatrove
 
 # Install additional useful packages
-/opt/conda/bin/conda run -n pytorch pip install accelerate pyyaml safetensors tqdm numpy
-
-# Clean up
-rm -rf /tmp/requirements.txt /tmp/nanotron_liunlp
+/opt/conda/bin/conda run -n pytorch pip install accelerate pyyaml safetensors tqdm numpy flash-attn --no-build-isolation
 
 %environment
 export PATH=/opt/conda/envs/pytorch/bin:$PATH
