@@ -15,30 +15,25 @@ export CXX=/usr/bin/g++
 
 # Create environment with Python 3.11
 /opt/conda/bin/conda create -n pytorch python=3.11 -y
-source /opt/conda/bin/activate pytorch
+
+# Use conda run to execute commands in the environment
+/opt/conda/bin/conda run -n pytorch pip install --upgrade pip
 
 # Install PyTorch with CUDA support
-conda install -y pytorch torchvision torchaudio pytorch-cuda=12.1 -c pytorch -c nvidia
-
-# Install dependencies from pip
-pip install --upgrade pip
+/opt/conda/bin/conda install -n pytorch -y pytorch torchvision torchaudio pytorch-cuda=12.1 -c pytorch -c nvidia
 
 # Install project requirements (tokenizers, transformers, datasets)
-pip install -r /tmp/requirements.txt
+/opt/conda/bin/conda run -n pytorch pip install -r /tmp/requirements.txt
 
 # Install nanotron from local copy
-pip install /tmp/nanotron_liunlp
+/opt/conda/bin/conda run -n pytorch pip install /tmp/nanotron_liunlp
 
 # Install nanotron optional dependencies for nanosets
-pip install transformers numba
-pip install git+https://github.com/huggingface/datatrove
+/opt/conda/bin/conda run -n pytorch pip install transformers numba
+/opt/conda/bin/conda run -n pytorch pip install git+https://github.com/huggingface/datatrove
 
 # Install additional useful packages
-pip install accelerate
-pip install pyyaml
-pip install safetensors
-pip install tqdm
-pip install numpy
+/opt/conda/bin/conda run -n pytorch pip install accelerate pyyaml safetensors tqdm numpy
 
 # Clean up
 rm -rf /tmp/requirements.txt /tmp/nanotron_liunlp
