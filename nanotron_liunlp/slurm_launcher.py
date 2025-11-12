@@ -58,7 +58,7 @@ DEFAULT_CONFIGS_PATH = "logs/configs"
 DEFAULT_SLURM_LOGS_PATH = "logs/slurm_logs"
 DEFAULT_SLURM_SCRIPTS_DIR = "logs/slurm_scripts"
 DEFAULT_CHECKPOINTS_PATH = "checkpoints"
-DEFAULT_RUN_TRAIN_SCRIPT = "run_train.py"
+DEFAULT_RUN_TRAIN_SCRIPT = "nanotron_liunlp/run_train.py"
 
 # Default model sizes - predefined configurations for common model sizes
 MODEL_SIZES = {
@@ -601,7 +601,14 @@ LAUNCHER="torchrun \\
 
 {args.pre_launch_commands}
 
-srun apptainer exec --nv {args.apptainer_image} bash -c "$LAUNCHER $CMD"
+# Get the directory where sbatch was called from
+LAUNCH_DIR=$(pwd)
+
+srun apptainer exec --nv \
+    --bind /mimer:/mimer \
+    --pwd $LAUNCH_DIR \
+    {args.apptainer_image} \
+    bash -c "$LAUNCHER $CMD"
 
 echo "END TIME: $(date)"
 end=$(date +%s)
