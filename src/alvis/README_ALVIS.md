@@ -13,7 +13,7 @@ This guide covers how to set up and run training jobs on the Alvis cluster at C3
 ## Prerequisites
 
 1. **Alvis account** with access to the project
-   - Default account: `NAISS2024-22-632`
+   - Default account: `NAISS2024-5-698`
    - Default NOBACKUP: `/mimer/NOBACKUP/groups/modular-llm/raising-an-llm-tdde19`
    - Modify in `setup_alvis.sh` if different
 
@@ -143,7 +143,7 @@ python nanotron_liunlp/slurm_launcher.py \
 | `--model` | Model size (160m, 410m, 1b, 3b, 7b, etc.) | `custom` |
 | `--gpus_per_node` | GPUs per node | `3` |
 | `--partition` | SLURM partition | `alvis` |
-| `--account` | SLURM account | `NAISS2024-22-632` |
+| `--account` | SLURM account | `NAISS2024-5-698` |
 | `--gpu_type` | GPU type (A100, A40) | `A100` |
 | `--constraint` | Memory constraint | `MEM512` |
 | `--time_limit` | Max time (HH:MM:SS or D-HH:MM:SS) | None |
@@ -339,7 +339,7 @@ If you see import errors when running in the container:
 
 ```bash
 # Test the container
-salloc -A NAISS2024-22-632 -p alvis --gpus-per-node=A100:1 -t 0-01:00:00
+salloc -A NAISS2024-5-698 -p alvis --gpus-per-node=A100:1 -t 0-01:00:00
 
 # Once allocated, test imports
 srun apptainer exec --nv src/alvis/pixel-env.sif python -c "import nanotron; print(nanotron.__version__)"

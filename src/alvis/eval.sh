@@ -1,5 +1,5 @@
 #!/bin/bash
-#SBATCH -A NAISS2024-22-632
+#SBATCH -A NAISS2024-5-698
 #SBATCH -p alvis
 #SBATCH -N 1 # Number of nodes
 #SBATCH --gpus-per-node=A100:3

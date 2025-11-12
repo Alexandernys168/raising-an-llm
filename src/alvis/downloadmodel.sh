@@ -15,7 +15,7 @@ do
 done
 
 # Directory where files will be downloaded
-TARGET_DIR="/mimer/NOBACKUP/groups/oskho10-nlp/mathias-ai-academy/ADDS-download"
+TARGET_DIR="oskho10-nlp/mathias-ai-academy/ADDS-download"
 
 # Use ADDS to initiate the download
 addsctl create -i $URL_LIST -d $TARGET_DIR

@@ -77,3 +77,4 @@ text_data/
 
 # Environment variables
 env.list
+.env

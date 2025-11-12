@@ -92,7 +92,7 @@ def parse_args():
     slurm_group = parser.add_argument_group("Slurm Configuration")
     slurm_group.add_argument("--gpus_per_node", type=int, default=3, help="Number of GPUs per node")
     slurm_group.add_argument("--partition", type=str, default="alvis", help="Slurm partition to use")
-    slurm_group.add_argument("--account", type=str, default="NAISS2024-22-632", help="Slurm account to use")
+    slurm_group.add_argument("--account", type=str, default="NAISS2024-5-698", help="Slurm account to use")
     slurm_group.add_argument("--qos", type=str, default="normal", help="Slurm QOS to use")
     slurm_group.add_argument("--time_limit", type=str, default=None, help="Time limit for the job (HH:MM:SS)")
     slurm_group.add_argument("--email", type=str, default=None, help="Email for job notifications")
@@ -483,6 +483,7 @@ def create_slurm_script(
 #SBATCH --cpus-per-task=60         # CPU cores per task
 #SBATCH --exclusive               # Exclusive use of nodes
 #SBATCH --gpus-per-node={args.gpu_type}:{gpus_per_node}
+#SBATCH --gres=ptmpdir:1          # Request temporary directory on node
 #SBATCH --partition={args.partition}
 #SBATCH --output={logs_path}/{timestamp}-%x-%j.out
 #SBATCH --qos={args.qos}
@@ -530,6 +531,14 @@ mkdir -p $TRANSFORMERS_CACHE
 echo "Environment directories set:"
 echo "HF_HOME is set to $HF_HOME"
 echo "TRANSFORMERS_CACHE is set to $TRANSFORMERS_CACHE"
+
+# Check for HuggingFace token (required for private datasets)
+if [ -z "${{HF_TOKEN}}" ]; then
+    echo "WARNING: HF_TOKEN not set. Private HuggingFace datasets will not be accessible."
+    echo "Set HF_TOKEN in your environment before submitting the job if needed."
+else
+    echo "HF_TOKEN is set and will be passed to the container"
+fi
 
 {args.extra_env}
 
@@ -604,9 +613,19 @@ LAUNCHER="torchrun \\
 # Get the directory where sbatch was called from
 LAUNCH_DIR=$(pwd)
 
+# Set up environment variables for apptainer
+APPTAINER_ENV=""
+if [ ! -z "${{HF_TOKEN}}" ]; then
+    APPTAINER_ENV="$APPTAINER_ENV --env HF_TOKEN=$HF_TOKEN"
+fi
+
 srun apptainer exec --nv \
     --bind /mimer:/mimer \
     --pwd $LAUNCH_DIR \
+    --env HF_HOME=$HF_HOME \
+    --env TRANSFORMERS_CACHE=$TRANSFORMERS_CACHE \
+    --env PYTORCH_CUDA_ALLOC_CONF=$PYTORCH_CUDA_ALLOC_CONF \
+    $APPTAINER_ENV \
     {args.apptainer_image} \
     bash -c "$LAUNCHER $CMD"
 
