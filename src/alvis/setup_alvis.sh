@@ -177,7 +177,8 @@ echo "[4/6] Building Apptainer container..."
 
 cd "${PROJECT_ROOT}/src/alvis"
 
-CONTAINER_PATH="${NOBACKUP_PROJECT}/containers/training-env.sif"
+# Store container in home directory instead of NOBACKUP
+CONTAINER_PATH="${PROJECT_ROOT}/pixel-env.sif"
 
 if [ -f "${CONTAINER_PATH}" ]; then
     echo "  ! Container already exists at ${CONTAINER_PATH}"
@@ -199,12 +200,8 @@ else
     CONTAINER_READY=true
 fi
 
-# Create symlink in project
-cd "${PROJECT_ROOT}/src/alvis"
-if [ ! -L "pixel-env.sif" ]; then
-    ln -s "${CONTAINER_PATH}" pixel-env.sif
-    echo "  ✓ Linked pixel-env.sif -> ${CONTAINER_PATH}"
-fi
+# Container is already in project root, no symlink needed
+echo "  ✓ Container location: ${CONTAINER_PATH}"
 
 echo ""
 
@@ -293,7 +290,7 @@ echo "  python nanotron_liunlp/slurm_launcher.py \\"
 echo "    --run my_experiment \\"
 echo "    --dataset-folder ${NOBACKUP_PROJECT}/data/text_data/train_10M \\"
 echo "    --tokenizer ${NOBACKUP_PROJECT}/tokenizer \\"
-echo "    --apptainer_image ${CONTAINER_PATH} \\"
+echo "    --apptainer_image ${PROJECT_ROOT}/pixel-env.sif \\"
 echo "    --checkpoints-path ${NOBACKUP_PROJECT}/checkpoints \\"
 echo "    --time_limit 0-02:00:00"
 echo ""
@@ -301,7 +298,7 @@ echo "Or use an existing config:"
 echo ""
 echo "  python nanotron_liunlp/slurm_launcher.py \\"
 echo "    --config nanotron_liunlp/examples/hypercloning/buckets.yaml \\"
-echo "    --apptainer_image ${CONTAINER_PATH}"
+echo "    --apptainer_image ${PROJECT_ROOT}/pixel-env.sif"
 echo ""
 echo "For more options: python nanotron_liunlp/slurm_launcher.py --help"
 echo ""

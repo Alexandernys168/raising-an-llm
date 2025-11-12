@@ -96,7 +96,7 @@ general:
   consumed_train_samples: null
   ignore_sanity_checks: true
   project: debug
-  run: tiny_llama_%date_%jobid
+  run: hypercloning_baseline_%date_%jobid
   seed: 42
   step: null
 lighteval: null

@@ -28,7 +28,7 @@ echo ""
 python nanotron_liunlp/slurm_launcher.py \
   --run hypercloning_baseline \
   --config nanotron_liunlp/examples/hypercloning/hypercloning_baseline.yaml \
-  --apptainer_image /mimer/NOBACKUP/groups/modular-llm/raising-an-llm-tdde19/containers/training-env.sif \
+  --apptainer_image /cephyr/users/matahlg/Alvis/raising-an-llm/pixel-env.sif \
   --time_limit 0-01:00:00
 
 echo ""
