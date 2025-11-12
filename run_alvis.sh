@@ -24,12 +24,11 @@ fi
 echo "✓ HF_TOKEN loaded"
 echo ""
 
-# Submit job
-python nanotron_liunlp/slurm_launcher.py \
-  --run hypercloning_baseline \
-  --config nanotron_liunlp/examples/hypercloning/hypercloning_baseline.yaml \
-  --apptainer_image /cephyr/users/matahlg/Alvis/raising-an-llm/pixel-env.sif \
-  --time_limit 0-01:00:00
+# Export for the batch script
+export HF_TOKEN
+
+# Submit the SLURM batch script
+sbatch src/alvis/train_hypercloning.sh
 
 echo ""
 echo "✓ Job submitted!"
