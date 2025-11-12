@@ -52,13 +52,18 @@ if [ -f "pixel-env.sif" ]; then
     read -p "  Rebuild? (y/N): " -n 1 -r
     echo
     if [[ $REPLY =~ ^[Yy]$ ]]; then
-        bash src/alvis/build.sh pixel-env.sif
+        cd src/alvis
+        bash build.sh ../../pixel-env.sif
+        cd ../..
         echo "  ✓ Container rebuilt"
     else
         echo "  ↷ Skipping container build"
     fi
 else
-    bash src/alvis/build.sh pixel-env.sif
+    echo "  Building container (this takes ~10-15 minutes)..."
+    cd src/alvis
+    bash build.sh ../../pixel-env.sif
+    cd ../..
     echo "  ✓ Container built"
 fi
 echo ""
