@@ -4,6 +4,9 @@
 
 
 ## Quick guide how to run evaluation pipeline
+
+#### Make sure you are running correct python version (Python 3.13 is used)
+#### Intall all requirements 
 ### Running Python scripts
 
 #### Fast Eval: evaluates blimp_fast, ewok_fast, wug_adj_nominalization, wug_past_tense
