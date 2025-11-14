@@ -1,0 +1,22 @@
+BLIMP score per checkpoint:
+
+- hf/checkpoints/experiments/scaling_factors/x8/1st/1000: 54.95
+- hf/checkpoints/experiments/scaling_factors/x8/1st/2000: 56.59
+- hf/checkpoints/experiments/scaling_factors/x8/1st/3000: 56.54
+- hf/checkpoints/experiments/scaling_factors/x8/1st/4000: 57.57
+- hf/checkpoints/experiments/scaling_factors/x8/1st/5000: 58.48
+- hf/checkpoints/experiments/scaling_factors/x8/1st/6000: 58.07
+- hf/checkpoints/experiments/scaling_factors/x8/1st/7000: 59.49
+- hf/checkpoints/experiments/scaling_factors/x8/1st/8000: 58.28
+- hf/checkpoints/experiments/scaling_factors/x8/1st/9000: 58.81
+- hf/checkpoints/experiments/scaling_factors/x8/1st/10000: 58.76
+- hf/checkpoints/experiments/scaling_factors/x8/2nd/1000: 58.37
+- hf/checkpoints/experiments/scaling_factors/x8/2nd/2000: 59.51
+- hf/checkpoints/experiments/scaling_factors/x8/2nd/3000: 59.94
+- hf/checkpoints/experiments/scaling_factors/x8/2nd/4000: 59.49
+- hf/checkpoints/experiments/scaling_factors/x8/2nd/5000: 61.32
+- hf/checkpoints/experiments/scaling_factors/x8/2nd/6000: 60.73
+- hf/checkpoints/experiments/scaling_factors/x8/2nd/7000: 61.12
+- hf/checkpoints/experiments/scaling_factors/x8/2nd/8000: 61.1
+- hf/checkpoints/experiments/scaling_factors/x8/2nd/9000: 61.43
+- hf/checkpoints/experiments/scaling_factors/x8/2nd/10000: 61.54

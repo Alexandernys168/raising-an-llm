@@ -19,6 +19,7 @@ build/
 *.csv
 *.jsonl
 *.txt
+!results.txt
 !requirements.txt
 *.parquet
 *.arrow
@@ -67,6 +68,7 @@ tokenizer/reports/*
 experiments/train/runs/
 **/checkpoint-*/
 **/runs/
+checkpoints/
 
 # V-envs
 venv/
@@ -77,3 +79,7 @@ text_data/
 
 # Environment variables
 env.list
+
+# Logs
+tb_logs/
+wandb/
