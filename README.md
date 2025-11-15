@@ -42,6 +42,15 @@ If you later want to run the trained model in the evaluation pipeline, you first
 ./src/training/convert.sh <checkpoint path> <save path>
 ```
 
+### Symmetry of weights 
+If you want to list the symmetry of weights in the trained model, save the model to huggingface format as displayed above, then run the following script:
+
+```
+./src/training/see_symmetry.sh <hf model path>
+```
+
+Measurements are both printed and graphs are saved to the root directory under the name "symImg.png".
+
 ### Detailed usage instructions
 
 If you want to jump into the docker container and work in it manually, first make sure that you have built the container:
