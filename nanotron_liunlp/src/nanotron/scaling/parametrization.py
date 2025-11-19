@@ -21,6 +21,29 @@ from torch import nn
 from torch.nn import init
 
 
+def get_noise_with_snr(weight: torch.tensor, snr_db: float):
+    """
+    Gaussian noise to be added to 'weight' so that the signal-to-noise
+    ratio becomes 'snr_db'.
+
+    Arguments:
+        weight:
+            Signal tensor.
+        snr_db:
+            Signal-to-noise ratio in decibels.
+
+    Returns:
+        Noise tensor.
+    """
+    signal_power = torch.mean(weight**2)
+    snr_linear = 10 ** (snr_db / 10)
+    noise_power = signal_power / snr_linear
+    noise = torch.randn_like(weight)
+    current_noise_power = torch.mean(noise**2)
+    noise = noise * torch.sqrt(noise_power / current_noise_power)
+    return noise.to(weight.dtype)
+
+
 class ParametrizationMethod(Enum):
     STANDARD = auto()
     SPECTRAL_MUP = auto()
@@ -189,16 +212,21 @@ class HyperCloningParametrizator(Parametrizator):
         self.embedding_dimension_cloning_factor = init_method.embedding_dimension_cloning_factor
         self._original_weights = None
         self._base_model = None
+        self.snr_db = init_method.snr_db
 
     def _clone_layer_norm(self, param_name: str, module: nn.Module, full_param_name: str):
         assert self._base_model is not None, "Base model weights have not been initialized for HyperCloning"
         assert param_name in ["weight", "bias"]
         base_param = self._base_model.get_parameter(full_param_name)
 
+        weights = base_param.repeat(self.embedding_dimension_cloning_factor)
+        if self.snr_db != None:
+            weights = weights + get_noise_with_snr(weights, self.snr_db)
+
         if "weight" == param_name:
-            module.weight.copy_(base_param.repeat(self.embedding_dimension_cloning_factor))
+            module.weight.copy_(weights)
         elif "bias" == param_name:
-            module.bias.copy_(base_param.repeat(self.embedding_dimension_cloning_factor))
+            module.bias.copy_(weights)
 
     def _clone_qkv(self, param_name: str, module: nn.Module, base_param: nn.Parameter) -> None:
         q_heads = self._model_args.model_config.num_attention_heads
@@ -241,6 +269,11 @@ class HyperCloningParametrizator(Parametrizator):
             q_weight = q_weight.view(d_qk, q_heads, base_d_model)
             k_weight = k_weight.view(d_qk, kv_heads, base_d_model)
             v_weight = v_weight.view(d_qk, kv_heads, base_d_model)
+
+            if self.snr_db != None:
+                q_weight = q_weight + get_noise_with_snr(q_weight, self.snr_db)
+                k_weight = k_weight + get_noise_with_snr(k_weight, self.snr_db)
+                v_weight = v_weight + get_noise_with_snr(v_weight, self.snr_db)
 
             module.weight.copy_(
                 torch.concat(
@@ -301,6 +334,8 @@ class HyperCloningParametrizator(Parametrizator):
                 # Repeat by the given factor and normalize
                 cloned_weight = base_param.repeat(out_features_scale, in_features_scale) / in_features_scale
 
+            if self.snr_db != None:
+                cloned_weight = cloned_weight + get_noise_with_snr(cloned_weight, self.snr_db)
             module.weight.copy_(cloned_weight)
 
         elif "bias" == param_name:
@@ -315,6 +350,10 @@ class HyperCloningParametrizator(Parametrizator):
         assert param_name == "weight"
 
         # Only clone embedding dimension and don't normalize by cloning factor
+        src_weights = self._base_model.get_parameter(full_param_name)
+        weights = src_weights.repeat(1, self.embedding_dimension_cloning_factor)
+        if self.snr_db != None:
+            weights = weights + get_noise_with_snr(weights, self.snr_db)
         module.weight.copy_(
             self._base_model.get_parameter(full_param_name).repeat(1, self.embedding_dimension_cloning_factor)
         )
