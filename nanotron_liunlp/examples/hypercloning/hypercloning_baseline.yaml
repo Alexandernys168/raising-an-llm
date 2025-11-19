@@ -204,5 +204,5 @@ tokens:
   limit_val_batches: 0
   micro_batch_size: 10
   sequence_length: 1024
-  train_steps: 15191
+  train_steps: 15190
   val_check_interval: -1
