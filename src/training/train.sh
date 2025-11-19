@@ -4,23 +4,10 @@ set -euo pipefail
 
 echo $0
 
-# Extract training data
-
-if ! [ -f ./text_data.zip ]; then
-    # TODO: can the .zip file be curled from somewhere?
-    echo error: text_data.zip not in project root, refer to the README for where to download it.
-    exit 1
-fi
-
-if ! [ -d ./text_data ]; then
-    unzip ./text_data.zip -d ./text_data
-fi
-
-if ! [ -d ./text_data/train_10M ]; then
-    pushd text_data
-    unzip ./train_10M.zip
-    popd
-fi
+# Load environment variables from env.list
+set -a
+source ./env.list
+set +a
 
 # Train tokenizer
 
@@ -32,7 +19,7 @@ fi
 uv pip install -r requirements.txt
 if ! [ -f ./tokenizer/artifacts/tokenizer.json ]; then
     # TODO: maybe add a flag to force re-train the tokenizer
-    uv run src/tokenizer/train_bpe_tokenizer.py --in text_data/train_10M/* --out tokenizer/artifacts
+    uv run src/tokenizer/train_bpe_tokenizer.py --hf-dataset Raising-an-llm/babylm-10m-easy-medium-hard-split --out tokenizer/artifacts
 fi
 
 # Build docker container used for model training
