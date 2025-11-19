@@ -1,7 +1,7 @@
 ## This baseline was built to somewhat represent the winning
 ## contribution of the 2023 BabyLM challenge.
 checkpoints:
-  checkpoint_interval: 2000
+  checkpoint_interval: 1519
   checkpoints_path: checkpoints
   checkpoints_path_is_shared_file_system: false
   resume_checkpoint_path: null
@@ -12,7 +12,7 @@ data_stages:
       dataset_overwrite_cache: false
       dataset_processing_num_proc_per_process: 12
       hf_dataset_config_name: null
-      hf_dataset_or_datasets: ltg/babylm-2024-baby-cosmo-fine-10m 
+      hf_dataset_or_datasets: Raising-an-llm/babylm-10m-easy-medium-hard-split
       hf_dataset_splits: train
       text_column_name: text
     num_loading_workers: 1
@@ -24,73 +24,109 @@ data_stages:
       dataset_overwrite_cache: false
       dataset_processing_num_proc_per_process: 12
       hf_dataset_config_name: null
-      hf_dataset_or_datasets: ltg/babylm-2024-baby-cosmo-fine-10m 
+      hf_dataset_or_datasets: Raising-an-llm/babylm-10m-easy-medium-hard-split
       hf_dataset_splits: train
       text_column_name: text
     num_loading_workers: 1
-    seed: 42
+    seed: 43
   name: Epoch 2
-  start_training_step: 1599
+  start_training_step: 1520
 - data:
     dataset:
       dataset_overwrite_cache: false
       dataset_processing_num_proc_per_process: 12
       hf_dataset_config_name: null
-      hf_dataset_or_datasets: ltg/babylm-2024-baby-cosmo-fine-10m 
+      hf_dataset_or_datasets: Raising-an-llm/babylm-10m-easy-medium-hard-split
       hf_dataset_splits: train
       text_column_name: text
     num_loading_workers: 1
-    seed: 42
+    seed: 44
   name: Epoch 3
-  start_training_step: 3198
+  start_training_step: 3039
 - data:
     dataset:
       dataset_overwrite_cache: false
       dataset_processing_num_proc_per_process: 12
       hf_dataset_config_name: null
-      hf_dataset_or_datasets: ltg/babylm-2024-baby-cosmo-fine-10m 
+      hf_dataset_or_datasets: Raising-an-llm/babylm-10m-easy-medium-hard-split
       hf_dataset_splits: train
       text_column_name: text
     num_loading_workers: 1
-    seed: 42
+    seed: 45
   name: Epoch 4
-  start_training_step: 4797
+  start_training_step: 4558
 - data:
     dataset:
       dataset_overwrite_cache: false
       dataset_processing_num_proc_per_process: 12
       hf_dataset_config_name: null
-      hf_dataset_or_datasets: ltg/babylm-2024-baby-cosmo-fine-10m 
+      hf_dataset_or_datasets: Raising-an-llm/babylm-10m-easy-medium-hard-split
       hf_dataset_splits: train
       text_column_name: text
     num_loading_workers: 1
-    seed: 42
+    seed: 46
   name: Epoch 5
-  start_training_step: 6396
+  start_training_step: 6077
 - data:
     dataset:
       dataset_overwrite_cache: false
       dataset_processing_num_proc_per_process: 12
       hf_dataset_config_name: null
-      hf_dataset_or_datasets: ltg/babylm-2024-baby-cosmo-fine-10m 
+      hf_dataset_or_datasets: Raising-an-llm/babylm-10m-easy-medium-hard-split
       hf_dataset_splits: train
       text_column_name: text
     num_loading_workers: 1
-    seed: 42
+    seed: 47
   name: Epoch 6
-  start_training_step: 7995
+  start_training_step: 7596
 - data:
     dataset:
       dataset_overwrite_cache: false
       dataset_processing_num_proc_per_process: 12
       hf_dataset_config_name: null
-      hf_dataset_or_datasets: ltg/babylm-2024-baby-cosmo-fine-10m 
+      hf_dataset_or_datasets: Raising-an-llm/babylm-10m-easy-medium-hard-split
       hf_dataset_splits: train
       text_column_name: text
     num_loading_workers: 1
-    seed: 42
+    seed: 48
   name: Epoch 7
-  start_training_step: 9594
+  start_training_step: 9115
+- data:
+    dataset:
+      dataset_overwrite_cache: false
+      dataset_processing_num_proc_per_process: 12
+      hf_dataset_config_name: null
+      hf_dataset_or_datasets: Raising-an-llm/babylm-10m-easy-medium-hard-split
+      hf_dataset_splits: train
+      text_column_name: text
+    num_loading_workers: 1
+    seed: 49
+  name: Epoch 8
+  start_training_step: 10634
+- data:
+    dataset:
+      dataset_overwrite_cache: false
+      dataset_processing_num_proc_per_process: 12
+      hf_dataset_config_name: null
+      hf_dataset_or_datasets: Raising-an-llm/babylm-10m-easy-medium-hard-split
+      hf_dataset_splits: train
+      text_column_name: text
+    num_loading_workers: 1
+    seed: 50
+  name: Epoch 9
+  start_training_step: 12153
+- data:
+    dataset:
+      dataset_overwrite_cache: false
+      dataset_processing_num_proc_per_process: 12
+      hf_dataset_config_name: null
+      hf_dataset_or_datasets: Raising-an-llm/babylm-10m-easy-medium-hard-split
+      hf_dataset_splits: train
+      text_column_name: text
+    num_loading_workers: 1
+    seed: 51
+  name: Epoch 10
+  start_training_step: 13672
 general:
   benchmark_csv_path: benchmark_llama.csv
   consumed_train_samples: null
@@ -168,5 +204,5 @@ tokens:
   limit_val_batches: 0
   micro_batch_size: 10
   sequence_length: 1024
-  train_steps: 100
+  train_steps: 15191
   val_check_interval: -1
