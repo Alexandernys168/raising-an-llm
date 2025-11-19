@@ -39,6 +39,7 @@ class HyperCloningInit:
     path: Path
     up_projection_cloning_factor: int = 2
     embedding_dimension_cloning_factor: int = 2
+    snr_db: Optional[float] = None
 
 
 @dataclass
