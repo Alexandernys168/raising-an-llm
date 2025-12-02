@@ -169,12 +169,73 @@ def check_converted_model_generation(save_path: Path):
     print("Generation (converted): ", tokenizer.batch_decode(out))
 
 
+def interactive_prompt_loop(save_path: Path, max_new_tokens: int = 100, temperature: float = 0.7, top_p: float = 0.85):
+    """Interactive prompting loop for the converted model."""
+    print("\n" + "="*60)
+    print("Interactive Model Prompting")
+    print("="*60)
+    print(f"Model loaded from: {save_path}")
+    print(f"Generation settings:")
+    print(f"  - Max tokens: {max_new_tokens}")
+    print(f"  - Temperature: {temperature}")
+    print(f"  - Top-p: {top_p}")
+    print(f"  - Sampling: Enabled")
+    print("\nType your prompts below (Ctrl+C or 'quit' to exit)")
+    print("="*60 + "\n")
+
+    # Load model and tokenizer once
+    tokenizer = AutoTokenizer.from_pretrained(save_path)
+    model = AutoModelForCausalLM.from_pretrained(save_path, trust_remote_code=True).cuda().bfloat16()
+
+    while True:
+        try:
+            # Get prompt from user
+            user_prompt = input("Prompt> ").strip()
+
+            # Check for exit commands
+            if user_prompt.lower() in ['quit', 'exit', 'q']:
+                print("Goodbye!")
+                break
+
+            # Skip empty prompts
+            if not user_prompt:
+                continue
+
+            # Tokenize and generate
+            input_ids = tokenizer(user_prompt, return_tensors="pt")["input_ids"].cuda()
+            print("\nGenerating...\n")
+
+            with torch.no_grad():
+                output = model.generate(
+                    input_ids,
+                    max_new_tokens=max_new_tokens,
+                    do_sample=True,           # Enable sampling
+                    temperature=temperature,   # Control randomness
+                    top_p=top_p,              # Nucleus sampling
+                )
+
+            # Decode and print
+            generated_text = tokenizer.decode(output[0], skip_special_tokens=True)
+            print(f"Response: {generated_text}\n")
+            print("-" * 60 + "\n")
+
+        except KeyboardInterrupt:
+            print("\n\nGoodbye!")
+            break
+        except Exception as e:
+            print(f"Error: {e}\n")
+            continue
+
+
 if __name__ == "__main__":
-    parser = ArgumentParser(description="Convert Nanotron weights to HF format")
+    parser = ArgumentParser(description="Convert Nanotron weights to HF format and prompt interactively")
     parser.add_argument("--checkpoint_path", type=Path, default="llama-7b", help="Path to the checkpoint")
     parser.add_argument("--save_path", type=Path, default="promptedModel", help="Path to save the HF model")
-    parser.add_argument("--prompt", type=str, default="Hello", help="Prompt to give to the model")
+    parser.add_argument("--prompt", type=str, default=None, help="Single prompt to give to the model (optional)")
     parser.add_argument("--tokenizer_name", type=str, default="meta-llama/Llama-2-7b-chat-hf")
+    parser.add_argument("--max_new_tokens", type=int, default=100, help="Maximum number of tokens to generate")
+    parser.add_argument("--temperature", type=float, default=0.7, help="Sampling temperature (higher = more random)")
+    parser.add_argument("--top_p", type=float, default=0.85, help="Nucleus sampling top-p value")
     parser.add_argument(
         "--config_cls",
         type=str,
@@ -182,8 +243,6 @@ if __name__ == "__main__":
         help="Config class to use for conversion (Either LlamaConfig or Qwen2Config)",
     )
     args = parser.parse_args()
-    
-    TEST_PROMPT = args.prompt
 
     if args.config_cls == "LlamaConfig":
         config_cls = NanotronLlamaConfig
@@ -194,16 +253,26 @@ if __name__ == "__main__":
             f"Invalid config class: {args.config_cls}. Should be one of [NanotronLlamaConfig, NanotronQwen2Config]"
         )
 
-
-
     # Convert Nanotron model to HF format.
+    print(f"Converting checkpoint from {args.checkpoint_path} to {args.save_path}...")
     convert_checkpoint_and_save(
         checkpoint_path=args.checkpoint_path,
         save_path=args.save_path,
         tokenizer_name=args.tokenizer_name,
         config_cls=config_cls,
     )
+    print(f"✓ Model saved to {args.save_path}\n")
 
-    # Check if the conversion was successful by generating some text.
-    if args.tokenizer_name is not None:
+    # Decide whether to run interactive or single prompt mode
+    if args.prompt is not None:
+        # Single prompt mode
+        TEST_PROMPT = args.prompt
         check_converted_model_generation(save_path=args.save_path)
+    else:
+        # Interactive mode (default)
+        interactive_prompt_loop(
+            save_path=args.save_path,
+            max_new_tokens=args.max_new_tokens,
+            temperature=args.temperature,
+            top_p=args.top_p
+        )
