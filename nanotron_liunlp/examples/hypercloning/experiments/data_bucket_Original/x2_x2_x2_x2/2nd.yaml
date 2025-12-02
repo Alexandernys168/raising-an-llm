@@ -1,0 +1,627 @@
+checkpoints:
+  checkpoint_interval: 1000
+  checkpoints_path: checkpoints/experiments/data_bucket_Original/x2_x2_x2_x2/2nd
+  checkpoints_path_is_shared_file_system: false
+  load_lr_scheduler: true
+  load_optimizer: true
+  resume_checkpoint_path: null
+  resume_metadata: true
+  save_final_state: true
+  save_initial_state: false
+data_stages:
+- data:
+    dataset:
+      dataset_overwrite_cache: false
+      dataset_processing_num_proc_per_process: 12
+      filter_args: null
+      hf_dataset_config_name: null
+      hf_dataset_or_datasets: Raising-an-llm/babylm-10m-easy-medium-hard-split
+      hf_dataset_splits: train
+      text_column_name: text
+    num_loading_workers: 1
+    seed: 1
+  name: Epoch 1
+  start_training_step: 1
+- data:
+    dataset:
+      dataset_overwrite_cache: false
+      dataset_processing_num_proc_per_process: 12
+      filter_args: null
+      hf_dataset_config_name: null
+      hf_dataset_or_datasets: Raising-an-llm/babylm-10m-easy-medium-hard-split
+      hf_dataset_splits: train
+      text_column_name: text
+    num_loading_workers: 1
+    seed: 2
+  name: Epoch 2
+  start_training_step: 255
+- data:
+    dataset:
+      dataset_overwrite_cache: false
+      dataset_processing_num_proc_per_process: 12
+      filter_args: null
+      hf_dataset_config_name: null
+      hf_dataset_or_datasets: Raising-an-llm/babylm-10m-easy-medium-hard-split
+      hf_dataset_splits: train
+      text_column_name: text
+    num_loading_workers: 1
+    seed: 3
+  name: Epoch 3
+  start_training_step: 509
+- data:
+    dataset:
+      dataset_overwrite_cache: false
+      dataset_processing_num_proc_per_process: 12
+      filter_args: null
+      hf_dataset_config_name: null
+      hf_dataset_or_datasets: Raising-an-llm/babylm-10m-easy-medium-hard-split
+      hf_dataset_splits: train
+      text_column_name: text
+    num_loading_workers: 1
+    seed: 4
+  name: Epoch 4
+  start_training_step: 763
+- data:
+    dataset:
+      dataset_overwrite_cache: false
+      dataset_processing_num_proc_per_process: 12
+      filter_args: null
+      hf_dataset_config_name: null
+      hf_dataset_or_datasets: Raising-an-llm/babylm-10m-easy-medium-hard-split
+      hf_dataset_splits: train
+      text_column_name: text
+    num_loading_workers: 1
+    seed: 5
+  name: Epoch 5
+  start_training_step: 1017
+- data:
+    dataset:
+      dataset_overwrite_cache: false
+      dataset_processing_num_proc_per_process: 12
+      filter_args: null
+      hf_dataset_config_name: null
+      hf_dataset_or_datasets: Raising-an-llm/babylm-10m-easy-medium-hard-split
+      hf_dataset_splits: train
+      text_column_name: text
+    num_loading_workers: 1
+    seed: 6
+  name: Epoch 6
+  start_training_step: 1271
+- data:
+    dataset:
+      dataset_overwrite_cache: false
+      dataset_processing_num_proc_per_process: 12
+      filter_args: null
+      hf_dataset_config_name: null
+      hf_dataset_or_datasets: Raising-an-llm/babylm-10m-easy-medium-hard-split
+      hf_dataset_splits: train
+      text_column_name: text
+    num_loading_workers: 1
+    seed: 7
+  name: Epoch 7
+  start_training_step: 1525
+- data:
+    dataset:
+      dataset_overwrite_cache: false
+      dataset_processing_num_proc_per_process: 12
+      filter_args: null
+      hf_dataset_config_name: null
+      hf_dataset_or_datasets: Raising-an-llm/babylm-10m-easy-medium-hard-split
+      hf_dataset_splits: train
+      text_column_name: text
+    num_loading_workers: 1
+    seed: 8
+  name: Epoch 8
+  start_training_step: 1779
+- data:
+    dataset:
+      dataset_overwrite_cache: false
+      dataset_processing_num_proc_per_process: 12
+      filter_args: null
+      hf_dataset_config_name: null
+      hf_dataset_or_datasets: Raising-an-llm/babylm-10m-easy-medium-hard-split
+      hf_dataset_splits: train
+      text_column_name: text
+    num_loading_workers: 1
+    seed: 9
+  name: Epoch 9
+  start_training_step: 2033
+- data:
+    dataset:
+      dataset_overwrite_cache: false
+      dataset_processing_num_proc_per_process: 12
+      filter_args: null
+      hf_dataset_config_name: null
+      hf_dataset_or_datasets: Raising-an-llm/babylm-10m-easy-medium-hard-split
+      hf_dataset_splits: train
+      text_column_name: text
+    num_loading_workers: 1
+    seed: 10
+  name: Epoch 10
+  start_training_step: 2287
+- data:
+    dataset:
+      dataset_overwrite_cache: false
+      dataset_processing_num_proc_per_process: 12
+      filter_args: null
+      hf_dataset_config_name: null
+      hf_dataset_or_datasets: Raising-an-llm/babylm-10m-easy-medium-hard-split
+      hf_dataset_splits: train
+      text_column_name: text
+    num_loading_workers: 1
+    seed: 11
+  name: Epoch 11
+  start_training_step: 2541
+- data:
+    dataset:
+      dataset_overwrite_cache: false
+      dataset_processing_num_proc_per_process: 12
+      filter_args: null
+      hf_dataset_config_name: null
+      hf_dataset_or_datasets: Raising-an-llm/babylm-10m-easy-medium-hard-split
+      hf_dataset_splits: train
+      text_column_name: text
+    num_loading_workers: 1
+    seed: 12
+  name: Epoch 12
+  start_training_step: 2795
+- data:
+    dataset:
+      dataset_overwrite_cache: false
+      dataset_processing_num_proc_per_process: 12
+      filter_args: null
+      hf_dataset_config_name: null
+      hf_dataset_or_datasets: Raising-an-llm/babylm-10m-easy-medium-hard-split
+      hf_dataset_splits: train
+      text_column_name: text
+    num_loading_workers: 1
+    seed: 13
+  name: Epoch 13
+  start_training_step: 3049
+- data:
+    dataset:
+      dataset_overwrite_cache: false
+      dataset_processing_num_proc_per_process: 12
+      filter_args: null
+      hf_dataset_config_name: null
+      hf_dataset_or_datasets: Raising-an-llm/babylm-10m-easy-medium-hard-split
+      hf_dataset_splits: train
+      text_column_name: text
+    num_loading_workers: 1
+    seed: 14
+  name: Epoch 14
+  start_training_step: 3303
+- data:
+    dataset:
+      dataset_overwrite_cache: false
+      dataset_processing_num_proc_per_process: 12
+      filter_args: null
+      hf_dataset_config_name: null
+      hf_dataset_or_datasets: Raising-an-llm/babylm-10m-easy-medium-hard-split
+      hf_dataset_splits: train
+      text_column_name: text
+    num_loading_workers: 1
+    seed: 15
+  name: Epoch 15
+  start_training_step: 3557
+- data:
+    dataset:
+      dataset_overwrite_cache: false
+      dataset_processing_num_proc_per_process: 12
+      filter_args: null
+      hf_dataset_config_name: null
+      hf_dataset_or_datasets: Raising-an-llm/babylm-10m-easy-medium-hard-split
+      hf_dataset_splits: train
+      text_column_name: text
+    num_loading_workers: 1
+    seed: 16
+  name: Epoch 16
+  start_training_step: 3811
+- data:
+    dataset:
+      dataset_overwrite_cache: false
+      dataset_processing_num_proc_per_process: 12
+      filter_args: null
+      hf_dataset_config_name: null
+      hf_dataset_or_datasets: Raising-an-llm/babylm-10m-easy-medium-hard-split
+      hf_dataset_splits: train
+      text_column_name: text
+    num_loading_workers: 1
+    seed: 17
+  name: Epoch 17
+  start_training_step: 4065
+- data:
+    dataset:
+      dataset_overwrite_cache: false
+      dataset_processing_num_proc_per_process: 12
+      filter_args: null
+      hf_dataset_config_name: null
+      hf_dataset_or_datasets: Raising-an-llm/babylm-10m-easy-medium-hard-split
+      hf_dataset_splits: train
+      text_column_name: text
+    num_loading_workers: 1
+    seed: 18
+  name: Epoch 18
+  start_training_step: 4319
+- data:
+    dataset:
+      dataset_overwrite_cache: false
+      dataset_processing_num_proc_per_process: 12
+      filter_args: null
+      hf_dataset_config_name: null
+      hf_dataset_or_datasets: Raising-an-llm/babylm-10m-easy-medium-hard-split
+      hf_dataset_splits: train
+      text_column_name: text
+    num_loading_workers: 1
+    seed: 19
+  name: Epoch 19
+  start_training_step: 4573
+- data:
+    dataset:
+      dataset_overwrite_cache: false
+      dataset_processing_num_proc_per_process: 12
+      filter_args: null
+      hf_dataset_config_name: null
+      hf_dataset_or_datasets: Raising-an-llm/babylm-10m-easy-medium-hard-split
+      hf_dataset_splits: train
+      text_column_name: text
+    num_loading_workers: 1
+    seed: 20
+  name: Epoch 20
+  start_training_step: 4827
+- data:
+    dataset:
+      dataset_overwrite_cache: false
+      dataset_processing_num_proc_per_process: 12
+      filter_args: null
+      hf_dataset_config_name: null
+      hf_dataset_or_datasets: Raising-an-llm/babylm-10m-easy-medium-hard-split
+      hf_dataset_splits: train
+      text_column_name: text
+    num_loading_workers: 1
+    seed: 21
+  name: Epoch 21
+  start_training_step: 5081
+- data:
+    dataset:
+      dataset_overwrite_cache: false
+      dataset_processing_num_proc_per_process: 12
+      filter_args: null
+      hf_dataset_config_name: null
+      hf_dataset_or_datasets: Raising-an-llm/babylm-10m-easy-medium-hard-split
+      hf_dataset_splits: train
+      text_column_name: text
+    num_loading_workers: 1
+    seed: 22
+  name: Epoch 22
+  start_training_step: 5335
+- data:
+    dataset:
+      dataset_overwrite_cache: false
+      dataset_processing_num_proc_per_process: 12
+      filter_args: null
+      hf_dataset_config_name: null
+      hf_dataset_or_datasets: Raising-an-llm/babylm-10m-easy-medium-hard-split
+      hf_dataset_splits: train
+      text_column_name: text
+    num_loading_workers: 1
+    seed: 23
+  name: Epoch 23
+  start_training_step: 5589
+- data:
+    dataset:
+      dataset_overwrite_cache: false
+      dataset_processing_num_proc_per_process: 12
+      filter_args: null
+      hf_dataset_config_name: null
+      hf_dataset_or_datasets: Raising-an-llm/babylm-10m-easy-medium-hard-split
+      hf_dataset_splits: train
+      text_column_name: text
+    num_loading_workers: 1
+    seed: 24
+  name: Epoch 24
+  start_training_step: 5843
+- data:
+    dataset:
+      dataset_overwrite_cache: false
+      dataset_processing_num_proc_per_process: 12
+      filter_args: null
+      hf_dataset_config_name: null
+      hf_dataset_or_datasets: Raising-an-llm/babylm-10m-easy-medium-hard-split
+      hf_dataset_splits: train
+      text_column_name: text
+    num_loading_workers: 1
+    seed: 25
+  name: Epoch 25
+  start_training_step: 6097
+- data:
+    dataset:
+      dataset_overwrite_cache: false
+      dataset_processing_num_proc_per_process: 12
+      filter_args: null
+      hf_dataset_config_name: null
+      hf_dataset_or_datasets: Raising-an-llm/babylm-10m-easy-medium-hard-split
+      hf_dataset_splits: train
+      text_column_name: text
+    num_loading_workers: 1
+    seed: 26
+  name: Epoch 26
+  start_training_step: 6351
+- data:
+    dataset:
+      dataset_overwrite_cache: false
+      dataset_processing_num_proc_per_process: 12
+      filter_args: null
+      hf_dataset_config_name: null
+      hf_dataset_or_datasets: Raising-an-llm/babylm-10m-easy-medium-hard-split
+      hf_dataset_splits: train
+      text_column_name: text
+    num_loading_workers: 1
+    seed: 27
+  name: Epoch 27
+  start_training_step: 6605
+- data:
+    dataset:
+      dataset_overwrite_cache: false
+      dataset_processing_num_proc_per_process: 12
+      filter_args: null
+      hf_dataset_config_name: null
+      hf_dataset_or_datasets: Raising-an-llm/babylm-10m-easy-medium-hard-split
+      hf_dataset_splits: train
+      text_column_name: text
+    num_loading_workers: 1
+    seed: 28
+  name: Epoch 28
+  start_training_step: 6859
+- data:
+    dataset:
+      dataset_overwrite_cache: false
+      dataset_processing_num_proc_per_process: 12
+      filter_args: null
+      hf_dataset_config_name: null
+      hf_dataset_or_datasets: Raising-an-llm/babylm-10m-easy-medium-hard-split
+      hf_dataset_splits: train
+      text_column_name: text
+    num_loading_workers: 1
+    seed: 29
+  name: Epoch 29
+  start_training_step: 7113
+- data:
+    dataset:
+      dataset_overwrite_cache: false
+      dataset_processing_num_proc_per_process: 12
+      filter_args: null
+      hf_dataset_config_name: null
+      hf_dataset_or_datasets: Raising-an-llm/babylm-10m-easy-medium-hard-split
+      hf_dataset_splits: train
+      text_column_name: text
+    num_loading_workers: 1
+    seed: 30
+  name: Epoch 30
+  start_training_step: 7367
+- data:
+    dataset:
+      dataset_overwrite_cache: false
+      dataset_processing_num_proc_per_process: 12
+      filter_args: null
+      hf_dataset_config_name: null
+      hf_dataset_or_datasets: Raising-an-llm/babylm-10m-easy-medium-hard-split
+      hf_dataset_splits: train
+      text_column_name: text
+    num_loading_workers: 1
+    seed: 31
+  name: Epoch 31
+  start_training_step: 7621
+- data:
+    dataset:
+      dataset_overwrite_cache: false
+      dataset_processing_num_proc_per_process: 12
+      filter_args: null
+      hf_dataset_config_name: null
+      hf_dataset_or_datasets: Raising-an-llm/babylm-10m-easy-medium-hard-split
+      hf_dataset_splits: train
+      text_column_name: text
+    num_loading_workers: 1
+    seed: 32
+  name: Epoch 32
+  start_training_step: 7875
+- data:
+    dataset:
+      dataset_overwrite_cache: false
+      dataset_processing_num_proc_per_process: 12
+      filter_args: null
+      hf_dataset_config_name: null
+      hf_dataset_or_datasets: Raising-an-llm/babylm-10m-easy-medium-hard-split
+      hf_dataset_splits: train
+      text_column_name: text
+    num_loading_workers: 1
+    seed: 33
+  name: Epoch 33
+  start_training_step: 8129
+- data:
+    dataset:
+      dataset_overwrite_cache: false
+      dataset_processing_num_proc_per_process: 12
+      filter_args: null
+      hf_dataset_config_name: null
+      hf_dataset_or_datasets: Raising-an-llm/babylm-10m-easy-medium-hard-split
+      hf_dataset_splits: train
+      text_column_name: text
+    num_loading_workers: 1
+    seed: 34
+  name: Epoch 34
+  start_training_step: 8383
+- data:
+    dataset:
+      dataset_overwrite_cache: false
+      dataset_processing_num_proc_per_process: 12
+      filter_args: null
+      hf_dataset_config_name: null
+      hf_dataset_or_datasets: Raising-an-llm/babylm-10m-easy-medium-hard-split
+      hf_dataset_splits: train
+      text_column_name: text
+    num_loading_workers: 1
+    seed: 35
+  name: Epoch 35
+  start_training_step: 8637
+- data:
+    dataset:
+      dataset_overwrite_cache: false
+      dataset_processing_num_proc_per_process: 12
+      filter_args: null
+      hf_dataset_config_name: null
+      hf_dataset_or_datasets: Raising-an-llm/babylm-10m-easy-medium-hard-split
+      hf_dataset_splits: train
+      text_column_name: text
+    num_loading_workers: 1
+    seed: 36
+  name: Epoch 36
+  start_training_step: 8891
+- data:
+    dataset:
+      dataset_overwrite_cache: false
+      dataset_processing_num_proc_per_process: 12
+      filter_args: null
+      hf_dataset_config_name: null
+      hf_dataset_or_datasets: Raising-an-llm/babylm-10m-easy-medium-hard-split
+      hf_dataset_splits: train
+      text_column_name: text
+    num_loading_workers: 1
+    seed: 37
+  name: Epoch 37
+  start_training_step: 9145
+- data:
+    dataset:
+      dataset_overwrite_cache: false
+      dataset_processing_num_proc_per_process: 12
+      filter_args: null
+      hf_dataset_config_name: null
+      hf_dataset_or_datasets: Raising-an-llm/babylm-10m-easy-medium-hard-split
+      hf_dataset_splits: train
+      text_column_name: text
+    num_loading_workers: 1
+    seed: 38
+  name: Epoch 38
+  start_training_step: 9399
+- data:
+    dataset:
+      dataset_overwrite_cache: false
+      dataset_processing_num_proc_per_process: 12
+      filter_args: null
+      hf_dataset_config_name: null
+      hf_dataset_or_datasets: Raising-an-llm/babylm-10m-easy-medium-hard-split
+      hf_dataset_splits: train
+      text_column_name: text
+    num_loading_workers: 1
+    seed: 39
+  name: Epoch 39
+  start_training_step: 9653
+- data:
+    dataset:
+      dataset_overwrite_cache: false
+      dataset_processing_num_proc_per_process: 12
+      filter_args: null
+      hf_dataset_config_name: null
+      hf_dataset_or_datasets: Raising-an-llm/babylm-10m-easy-medium-hard-split
+      hf_dataset_splits: train
+      text_column_name: text
+    num_loading_workers: 1
+    seed: 40
+  name: Epoch 40
+  start_training_step: 9907
+general:
+  benchmark_csv_path: null
+  consumed_train_samples: null
+  ignore_sanity_checks: true
+  project: hypercloning_experiments
+  run: x2_x2_x2_x2_2nd_%date_%jobid
+  seed: 42
+  step: null
+hf_upload: null
+lighteval: null
+logging:
+  iteration_step_info_interval: 1
+  log_level: info
+  log_level_replica: info
+metrics_logging: null
+model:
+  ddp_bucket_cap_mb: 25
+  dtype: bfloat16
+  init_method:
+    embedding_dimension_cloning_factor: 2
+    path: checkpoints/experiments/data_bucket_baseline/x2_x2_x2_x2/1st/10000
+    snr_db: 5
+    up_projection_cloning_factor: 2
+  make_vocab_size_divisible_by: 1
+  model_config:
+    _attn_implementation: flash_attention_2
+    attention_bias: false
+    bos_token_id: 2
+    eos_token_id: 3
+    hidden_act: silu
+    hidden_size: 96
+    initializer_range: 0.02
+    intermediate_size: 320
+    is_llama_config: true
+    lm_head_normalization_factor: 2
+    max_position_embeddings: 1024
+    num_attention_heads: 4
+    num_hidden_layers: 12
+    num_key_value_heads: 2
+    pad_token_id: 0
+    pretraining_tp: 1
+    rms_norm_eps: 1.0e-05
+    rope_interleaved: false
+    rope_scaling: null
+    rope_theta: 10000.0
+    tie_word_embeddings: true
+    use_cache: true
+    vocab_size: 8192
+    z_loss_coefficient: 0.0001
+    z_loss_enabled: false
+optimizer:
+  accumulate_grad_in_fp32: true
+  clip_grad: 1.0
+  learning_rate_scheduler:
+    learning_rate: 0.0005
+    lr_decay_starting_step: null
+    lr_decay_steps: 10000
+    lr_decay_style: cosine
+    lr_warmup_steps: 2
+    lr_warmup_style: linear
+    min_decay_lr: 0.0005
+  optimizer_factory:
+    adam_beta1: 0.9
+    adam_beta2: 0.95
+    adam_eps: 1.0e-08
+    name: adamW
+    torch_adam_is_fused: true
+  weight_decay: 0.01
+  weight_decay_exclude_named_params: []
+  zero_stage: 0
+parallelism:
+  context_parallel_size: 1
+  dp: 1
+  expert_parallel_size: 1
+  moe_layer_recompute: false
+  pp: 1
+  pp_engine: 1f1b
+  recompute_layer: false
+  tp: 1
+  tp_linear_async_communication: true
+  tp_mode: REDUCE_SCATTER
+  tp_recompute_allgather: true
+profiler: null
+s3_upload: null
+tokenizer:
+  tokenizer_max_length: null
+  tokenizer_name_or_path: ./tokenizer/artifacts/
+  tokenizer_revision: null
+tokens:
+  batch_accumulation_per_replica: 1
+  limit_test_batches: 0
+  limit_val_batches: 0
+  micro_batch_size: 10
+  sequence_length: 1024
+  train_steps: 10000
+  val_check_interval: -1

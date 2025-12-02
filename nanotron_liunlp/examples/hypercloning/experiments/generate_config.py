@@ -21,24 +21,24 @@ from nanotron.config import (
 )
 
 num_training_steps = 10000
-steps_per_data_stage = 1598
-checkpoints_path = "./checkpoints"
+steps_per_data_stage = 1599
+checkpoints_path = "./checkpoints/experiments/data_bucket_Original_Sorted/x2_x2_x2_x2/4th"
 checkpoint_interval = 1000
-wandb_project = "debug"
-wandb_run_name = "example"
+wandb_project = "hypercloning_experiments"
+wandb_run_name = "x2_x2_x2_x2_4th_data_bucket_Original"
 
 model_config = LlamaConfig(
-    lm_head_normalization_factor=2,
+    lm_head_normalization_factor=8,
     bos_token_id=2,
     eos_token_id=3,
     hidden_act="silu",
-    hidden_size=96,
+    hidden_size=384,
     initializer_range=0.02,
-    intermediate_size=320,
+    intermediate_size=1280,
     max_position_embeddings=1024,
-    num_attention_heads=4,
+    num_attention_heads=16,
     num_hidden_layers=12,
-    num_key_value_heads=2,
+    num_key_value_heads=8,
     pad_token_id=0,
     pretraining_tp=1,
     rms_norm_eps=1e-05,
@@ -53,12 +53,12 @@ model_config = LlamaConfig(
 
 # init_method = RandomInit(std=0.025)
 
-# init_method = HyperCloningInit(
-#     path="checkpoints/experiments/scaling_factors/x2_x2_x2_x2/1st/10000",
-#     up_projection_cloning_factor=2,
-#     embedding_dimension_cloning_factor=2,
-#     snr_db=None,
-# )
+init_method = HyperCloningInit(
+    path="checkpoints/experiments/data_bucket_Original_Sorted/x2_x2_x2_x2/3rd/10000",
+    up_projection_cloning_factor=2,
+    embedding_dimension_cloning_factor=2,
+    snr_db=5,
+)
 
 learning_rate = LRSchedulerArgs(
     learning_rate=0.0005, 
@@ -113,10 +113,10 @@ for i, training_step in enumerate(range(1, num_training_steps, steps_per_data_st
                 dataset_overwrite_cache=False,
                 dataset_processing_num_proc_per_process=12,
                 hf_dataset_config_name=None,
-                hf_dataset_or_datasets="Raising-an-llm/babylm-10m-easy-medium-hard-split",
+                hf_dataset_or_datasets="Raising-an-llm/babylm-10m-easy-medium-hard-sorted",
                 hf_dataset_splits="train",
                 text_column_name="text",
-                filter_args=None
+                #filter_args
             ),
             seed=epoch_num,
             num_loading_workers=1,
@@ -149,4 +149,4 @@ config = Config(
 
 if __name__ == "__main__":
     dir = os.path.dirname(__file__)
-    config.save_as_yaml(f"{dir}/generated_config.yaml")
+    config.save_as_yaml(f"{dir}/4th.yaml")
