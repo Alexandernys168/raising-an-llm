@@ -19,6 +19,13 @@ SAVE_PATH="hf_model_interactive"
 # Run Interactive Prompting
 # ============================================
 
+# If a checkpoint is provided then that checkpoint is used:
+if [ -n "${1-}" ]; then
+    echo $1
+    CHECKPOINT_PATH=$1
+fi
+
+
 echo "=========================================="
 echo "Interactive Model Prompting"
 echo "=========================================="

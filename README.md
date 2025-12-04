@@ -53,6 +53,15 @@ Note: You also must be in the nanotron uv venv with its dependencies.
 
 Measurements are both printed and graphs are saved to the root directory under the name "symImg.png".
 
+
+### Prompting checkpoint models
+If you want to prompt a checkpoint model, run the following command:
+```
+./src/training/prompt_model.sh checkpoint_path
+```
+Alternatively, you can specify the checkpoint path in prompt_model.sh
+
+
 ### Detailed usage instructions
 
 If you want to jump into the docker container and work in it manually, first make sure that you have built the container:
