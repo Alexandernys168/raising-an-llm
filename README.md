@@ -1,4 +1,5 @@
 # Raising an LLM
+In this project, we trained and evaluated small language models using a 10M-word dataset. The focus is on exploring how HyperCloning and curriculum learning can improve training efficiency and model performance. HyperCloning allows models to gradually increase in size during training, while curriculum learning helps maintain linguistic knowledge by structuring the data from easy to hard examples. The project demonstrates that combining these approaches can produce robust language models even with limited data and compute resources.
 
 ## Tokenizer (BabyLM 10M, BPE 8k)
 - **Fil**: `configs/babylm_bpe_8k.json` (Hugging Face Tokenizers JSON, byte_fallback + ByteLevel)
