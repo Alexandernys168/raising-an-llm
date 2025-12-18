@@ -1,4 +1,5 @@
 import matplotlib.pyplot as plt
+import matplotlib.lines as mlines
 
 baseline_x = [
     2186.41,
@@ -240,10 +241,16 @@ plt.plot(baseline_x, baseline_y, ",-C0", label="Baseline")
 plt.plot(x4_x2_x, x4_x2_y, ",-C1", label="x4_x2")
 plt.plot(x4_x2_clone_x, x4_x2_clone_y, "o C1")
 plt.plot(x2_x2_x2_x, x2_x2_x2_y, ",-C2", label="x2_x2_x2")
-plt.plot(x2_x2_x2_clone_x, x2_x2_x2_clone_y, "o C2")
+plt.plot(x2_x2_x2_clone_x, x2_x2_x2_clone_y, "^ C2")
 plt.plot(x8_x, x8_y, ",-C3", label="x8")
-plt.plot(x8_clone_x, x8_clone_y, "o C3")
-plt.legend(loc="best")
+plt.plot(x8_clone_x, x8_clone_y, "s C3")
+
+baseline_legend = mlines.Line2D([], [], color='C0', label='baseline')
+x4_x2_legend = mlines.Line2D([], [], color='C1', marker='o', label='x4-x2')
+x2_x2_x2_legend = mlines.Line2D([], [], color='C2', marker='^', label='x2-x2-x2')
+x8_legend = mlines.Line2D([], [], color='C3', marker='s', label='x8')
+plt.legend(loc="best", handles=[baseline_legend, x4_x2_legend, x2_x2_x2_legend, x8_legend])
+
 plt.xlabel("TFLOPS")
 plt.ylabel("BLIMP score")
 plt.show()
