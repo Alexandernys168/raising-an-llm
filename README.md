@@ -29,6 +29,8 @@ Once you have done the above steps, run the following script from the project ro
 
 Where the second parameter denotes the model you wish to train. After performing the installation instructions, this script extracts the training data, trains a tokenizer, builds a docker container for training models and runs the container with the specified model config. The training saves checkpoints at regular intervals. Exactly when and where these checkpoints are saved are specified in the model config (see the `checkpoints` section in the config file).
 
+Check model1.yaml and model2.yaml configurations as references for initializing a base model (model1.yaml) and for scaling a model through hypercloning (model2.yaml)
+
 Note that if you want to cancel the training after it has started, running Ctrl-C in the terminal will only detach you from the docker container, but not stop the running process. To stop the training, run `docker container ls` to find the running process and stop it with `docker container stop`.
 
 If you later want to run the trained model in the evaluation pipeline, you first need to convert the trained checkpoints from nanotron format to huggingface format. To do so run the following script:
