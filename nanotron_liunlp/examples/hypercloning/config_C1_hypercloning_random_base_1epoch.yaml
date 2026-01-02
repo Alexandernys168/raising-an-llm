@@ -1,7 +1,8 @@
 ## Condition C Stage 1: Hypercloning Random Base Model (1 epoch version)
 ## Train small base model (hidden_size: 48) with random data for ~0.38 epochs
+## Saving 10 checkpoints: every 23 steps
 checkpoints:
-  checkpoint_interval: 235
+  checkpoint_interval: 23
   checkpoints_path: checkpoints_C1_hypercloning_random_base_1epoch
   checkpoints_path_is_shared_file_system: false
   resume_checkpoint_path: null

@@ -1,7 +1,8 @@
 ## Condition B: Curriculum Learning (Easy → Medium → Hard, 1 epoch per bucket)
 ## 235 steps per bucket × 3 buckets = 705 total steps
+## Saving 10 checkpoints: every 70 steps
 checkpoints:
-  checkpoint_interval: 235
+  checkpoint_interval: 70
   checkpoints_path: checkpoints_B_curriculum_1epoch
   checkpoints_path_is_shared_file_system: false
   resume_checkpoint_path: null

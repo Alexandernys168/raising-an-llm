@@ -1,7 +1,8 @@
 ## Condition C Stage 3: Hypercloning Random → 192 hidden_size (1 epoch version)
 ## Clone from C2 (96→192) and train for ~0.25 epochs
+## Saving 10 checkpoints: every 15 steps
 checkpoints:
-  checkpoint_interval: 157
+  checkpoint_interval: 15
   checkpoints_path: checkpoints_C3_hypercloning_random_192_1epoch
   checkpoints_path_is_shared_file_system: false
   resume_checkpoint_path: null

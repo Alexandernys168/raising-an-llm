@@ -1,7 +1,8 @@
 ## Condition A: Baseline Random (1 epoch)
 ## 1 epoch × 705 steps = 705 total steps
+## Saving 10 checkpoints: every 70 steps
 checkpoints:
-  checkpoint_interval: 705
+  checkpoint_interval: 70
   checkpoints_path: checkpoints_A_baseline_random_1epoch
   checkpoints_path_is_shared_file_system: false
   resume_checkpoint_path: null

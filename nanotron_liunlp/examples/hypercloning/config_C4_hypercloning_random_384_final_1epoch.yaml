@@ -1,8 +1,9 @@
 ## Condition C Stage 4 (Final): Hypercloning Random → 384 hidden_size (1 epoch version)
 ## Clone from C3 (192→384) and train for ~0.25 epochs to reach 1 epoch total
 ## This is the FINAL model for Condition C, same size as A, B, D
+## Saving 10 checkpoints: every 23 steps
 checkpoints:
-  checkpoint_interval: 235
+  checkpoint_interval: 23
   checkpoints_path: checkpoints_C4_hypercloning_random_384_final_1epoch
   checkpoints_path_is_shared_file_system: false
   resume_checkpoint_path: null

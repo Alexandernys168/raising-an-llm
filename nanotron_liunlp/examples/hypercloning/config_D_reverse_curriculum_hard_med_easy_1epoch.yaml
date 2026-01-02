@@ -1,13 +1,14 @@
 ## Condition D: Reverse Curriculum (Hard → Medium → Easy, 1 epoch per bucket)
 ## 235 steps per bucket × 3 buckets = 705 total steps
+## Saving 10 checkpoints: every 70 steps
 checkpoints:
-  checkpoint_interval: 235
+  checkpoint_interval: 70
   checkpoints_path: checkpoints_D_reverse_curriculum_1epoch
   checkpoints_path_is_shared_file_system: false
   resume_checkpoint_path: null
   save_initial_state: false
 data_stages:
-# Hard bucket: ~0.34 epochs (steps 1-507)
+# Hard bucket: 1 epoch (steps 1-235)
 - data:
     dataset:
       dataset_overwrite_cache: false
@@ -23,7 +24,7 @@ data_stages:
     seed: 42
   name: Hard Bucket
   start_training_step: 1
-# Medium bucket: ~0.33 epochs (steps 508-1013)
+# Medium bucket: 1 epoch (steps 236-470)
 - data:
     dataset:
       dataset_overwrite_cache: false
@@ -38,8 +39,8 @@ data_stages:
     num_loading_workers: 1
     seed: 43
   name: Medium Bucket
-  start_training_step: 508
-# Easy bucket: ~0.33 epochs (steps 1014-1519)
+  start_training_step: 236
+# Easy bucket: 1 epoch (steps 471-705)
 - data:
     dataset:
       dataset_overwrite_cache: false
@@ -54,7 +55,7 @@ data_stages:
     num_loading_workers: 1
     seed: 44
   name: Easy Bucket
-  start_training_step: 1014
+  start_training_step: 471
 general:
   benchmark_csv_path: benchmark_llama.csv
   consumed_train_samples: null

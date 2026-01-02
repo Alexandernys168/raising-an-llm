@@ -6,8 +6,8 @@ import json
 from pathlib import Path
 
 def calculate_model_params(config):
-    """Calculate total model parameters from config."""
-    model_cfg = config["model"]["model_config"]
+    """Calculate  model parameters from config."""
+    model_cfg = conftotalig["model"]["model_config"]
 
     hidden_size = model_cfg["hidden_size"]
     num_layers = model_cfg["num_hidden_layers"]
