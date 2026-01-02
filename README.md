@@ -1,6 +1,12 @@
 # Raising an LLM
 In this project, we trained and evaluated small language models using a 10M-word dataset. The focus is on exploring how HyperCloning and curriculum learning can improve training efficiency and model performance. HyperCloning allows models to gradually increase in size during training, while curriculum learning helps maintain linguistic knowledge by structuring the data from easy to hard examples. The project demonstrates that combining these approaches can produce robust language models even with limited data and compute resources.
 
+## Demo
+
+The project includes an interactive web demo for comparing the base and instruction-tuned TinyStories models side-by-side. The demo runs a FastAPI server in Docker that loads both 30M parameter models and generates stories in parallel, streaming the output in real-time. Users can enter custom prompts or select from preset story templates (using words, from summary, or with features) and quick story buttons. The interface allows adjusting temperature and max tokens for generation. To run the demo, execute `./demo/run_demo.sh` and open http://localhost:8000 in your browser.
+
+![Demo Screenshot](demo/demo.png)
+
 ## Installation instruction
 
 This project assumes you have [uv](https://docs.astral.sh/uv/) installed. Please refer to the linked page for how to install it if you don't already have it.
