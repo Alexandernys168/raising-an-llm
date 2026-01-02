@@ -1,5 +1,7 @@
 # Raising an LLM
-In this project, we trained and evaluated small language models using a 10M-word dataset. The focus is on exploring how HyperCloning and curriculum learning can improve training efficiency and model performance. HyperCloning allows models to gradually increase in size during training, while curriculum learning helps maintain linguistic knowledge by structuring the data from easy to hard examples. The project demonstrates that combining these approaches can produce robust language models even with limited data and compute resources.
+In this project, we trained and evaluated small language models using a 10M-word dataset. The focus is on exploring how HyperCloning and curriculum learning can improve training efficiency and model performance. HyperCloning allows models to gradually increase in size during training, while curriculum learning helps maintain linguistic knowledge by structuring the data from easy to hard examples. The project demonstrates that combining these approaches can produce robust language models even with limited data and compute resources. See the [final presentation](final-presentation.pdf) for more details.
+
+Pretraining dataset: [Raising-an-llm/babylm-10m-easy-medium-hard-sorted](https://huggingface.co/datasets/Raising-an-llm/babylm-10m-easy-medium-hard-sorted)
 
 ## Demo
 
