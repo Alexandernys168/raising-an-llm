@@ -5,6 +5,9 @@ In this project, we trained and evaluated small language models using a 10M-word
 
 The project includes an interactive web demo for comparing the base and instruction-tuned TinyStories models side-by-side. The demo runs a FastAPI server in Docker that loads both 30M parameter models and generates stories in parallel, streaming the output in real-time. Users can enter custom prompts or select from preset story templates (using words, from summary, or with features) and quick story buttons. The interface allows adjusting temperature and max tokens for generation. To run the demo, execute `./demo/run_demo.sh` and open http://localhost:8000 in your browser.
 
+- Models: [tinystories-30m-base](https://huggingface.co/Raising-an-llm/tinystories-30m-base), [tinystories-30m-instruct](https://huggingface.co/Raising-an-llm/tinystories-30m-instruct)
+- Datasets: [ltg/babylm-2024-baby-cosmo-fine-10m](https://huggingface.co/datasets/ltg/babylm-2024-baby-cosmo-fine-10m), [roneneldan/TinyStoriesInstruct](https://huggingface.co/datasets/roneneldan/TinyStoriesInstruct)
+
 ![Demo Screenshot](demo/demo.png)
 
 ## Installation instruction
