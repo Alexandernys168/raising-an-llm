@@ -1,0 +1,32 @@
+BLIMP score per checkpoint:
+
+- hf/checkpoints/experiments/scaling_factors/x4_x2/1st/1000: 53.83
+- hf/checkpoints/experiments/scaling_factors/x4_x2/1st/2000: 56.1
+- hf/checkpoints/experiments/scaling_factors/x4_x2/1st/3000: 56.37
+- hf/checkpoints/experiments/scaling_factors/x4_x2/1st/4000: 58.22
+- hf/checkpoints/experiments/scaling_factors/x4_x2/1st/5000: 59.58
+- hf/checkpoints/experiments/scaling_factors/x4_x2/1st/6000: 58.98
+- hf/checkpoints/experiments/scaling_factors/x4_x2/1st/7000: 60.46
+- hf/checkpoints/experiments/scaling_factors/x4_x2/1st/8000: 58.72
+- hf/checkpoints/experiments/scaling_factors/x4_x2/1st/9000: 59.32
+- hf/checkpoints/experiments/scaling_factors/x4_x2/1st/10000: 59.93
+- hf/checkpoints/experiments/scaling_factors/x4_x2/2nd/1000: 58.24
+- hf/checkpoints/experiments/scaling_factors/x4_x2/2nd/2000: 59.41
+- hf/checkpoints/experiments/scaling_factors/x4_x2/2nd/3000: 60.9
+- hf/checkpoints/experiments/scaling_factors/x4_x2/2nd/4000: 60.21
+- hf/checkpoints/experiments/scaling_factors/x4_x2/2nd/5000: 62.25
+- hf/checkpoints/experiments/scaling_factors/x4_x2/2nd/6000: 61.87
+- hf/checkpoints/experiments/scaling_factors/x4_x2/2nd/7000: 62.76
+- hf/checkpoints/experiments/scaling_factors/x4_x2/2nd/8000: 62.31
+- hf/checkpoints/experiments/scaling_factors/x4_x2/2nd/9000: 61.29
+- hf/checkpoints/experiments/scaling_factors/x4_x2/2nd/10000: 61.39
+- hf/checkpoints/experiments/scaling_factors/x4_x2/3rd/1000: 61.27
+- hf/checkpoints/experiments/scaling_factors/x4_x2/3rd/2000: 61.28
+- hf/checkpoints/experiments/scaling_factors/x4_x2/3rd/3000: 61.43
+- hf/checkpoints/experiments/scaling_factors/x4_x2/3rd/4000: 61.29
+- hf/checkpoints/experiments/scaling_factors/x4_x2/3rd/5000: 61.64
+- hf/checkpoints/experiments/scaling_factors/x4_x2/3rd/6000: 62.04
+- hf/checkpoints/experiments/scaling_factors/x4_x2/3rd/7000: 61.57
+- hf/checkpoints/experiments/scaling_factors/x4_x2/3rd/8000: 61.56
+- hf/checkpoints/experiments/scaling_factors/x4_x2/3rd/9000: 61.94
+- hf/checkpoints/experiments/scaling_factors/x4_x2/3rd/10000: 61.01

@@ -1,0 +1,28 @@
+BLIMP score per checkpoint:
+
+hf_checkpoints/1st/1000: 54.57
+hf_checkpoints/1st/2000: 56.24
+hf_checkpoints/1st/3000: 57.54
+hf_checkpoints/1st/4000: 58.83
+hf_checkpoints/1st/5000: 59.37
+hf_checkpoints/1st/6000: 59.10
+hf_checkpoints/1st/7000: 59.64
+hf_checkpoints/1st/8000: 58.83
+hf_checkpoints/1st/9000: 59.70
+hf_checkpoints/1st/10000: 59.63
+hf_checkpoints/2nd/1000: 58.90
+hf_checkpoints/2nd/2000: 60.16
+hf_checkpoints/2nd/3000: 61.27
+hf_checkpoints/2nd/4000: 62.18
+hf_checkpoints/2nd/5000: 63.34
+hf_checkpoints/2nd/6000: 64.12
+hf_checkpoints/2nd/7000: 63.43
+hf_checkpoints/2nd/8000: 63.58
+hf_checkpoints/2nd/9000: 62.80
+hf_checkpoints/2nd/10000: 63.81
+hf_checkpoints/3rd/1000: 63.60
+hf_checkpoints/3rd/2000: 65.36
+hf_checkpoints/3rd/3000: 64.25
+hf_checkpoints/3rd/4000: 65.84
+hf_checkpoints/3rd/5000: 66.70
+hf_checkpoints/3rd/6000: 67.55

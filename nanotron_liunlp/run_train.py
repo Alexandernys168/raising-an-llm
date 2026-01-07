@@ -42,6 +42,8 @@ from nanotron.trainer import DistributedTrainer
 from nanotron.utils import main_rank_first
 from torch.utils.data import DataLoader
 
+from datasets import Dataset
+
 try:
     from huggingface_hub import __version__ as hf_hub_version
     from transformers import AutoTokenizer
@@ -55,6 +57,25 @@ logger = logging.get_logger(__name__)
 # import lovely_tensors as lt
 
 # lt.monkey_patch()
+
+
+def filter_dataset(raw_dataset: Dataset, filter_args: dict):
+    def filter_func(x):
+        for field in filter_args:
+            query = filter_args[field]
+            if isinstance(query, list):
+                if x[field] not in query:
+                    return False
+            elif isinstance(query, dict):
+                if "less_than" in query and x[field] >= query["less_than"]:
+                    return False
+                if "greater_than" in query and x[field] <= query["greater_than"]:
+                    return False
+            else:
+                raise ValueError(f"Unsupported target value in filter_args. {field}: {query}")
+        return True
+
+    return raw_dataset.filter(filter_func)
 
 
 def get_dataloader_from_data_stage(
@@ -117,6 +138,10 @@ def get_dataloader_from_data_stage(
                 hf_dataset_config_name=data.dataset.hf_dataset_config_name,
                 splits=data.dataset.hf_dataset_splits,
             )["train"]
+
+            # Perform optional data filtering
+            if data.dataset.filter_args:
+                raw_dataset = filter_dataset(raw_dataset, data.dataset.filter_args)
 
             tokenizer = AutoTokenizer.from_pretrained(tokenizer_path)
             tokenizer.padding_side = "left"
@@ -192,7 +217,7 @@ def get_dataloader_from_data_stage(
         assert (
             len(tokenizer) == trainer.model_config.vocab_size
         ), f"Tokenizer vocab size ({len(tokenizer)}) does not match model config vocab size ({trainer.model_config.vocab_size}). "
-        
+
         if data.dataset.dataset_num_samples:
             num_samples = sum(data.dataset.dataset_num_samples)
             log_rank(

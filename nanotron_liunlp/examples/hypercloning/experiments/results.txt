@@ -1,0 +1,12 @@
+BLIMP score per checkpoint for the baseline model:
+
+- hf/checkpoints/experiments/baseline/1000: 56.3
+- hf/checkpoints/experiments/baseline/2000: 60.02
+- hf/checkpoints/experiments/baseline/3000: 61.74
+- hf/checkpoints/experiments/baseline/4000: 63.13
+- hf/checkpoints/experiments/baseline/5000: 64.22
+- hf/checkpoints/experiments/baseline/6000: 66.16
+- hf/checkpoints/experiments/baseline/7000: 64.89
+- hf/checkpoints/experiments/baseline/8000: 64.84
+- hf/checkpoints/experiments/baseline/9000: 63.63
+- hf/checkpoints/experiments/baseline/10000: 66.29

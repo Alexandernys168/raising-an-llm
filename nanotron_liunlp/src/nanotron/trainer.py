@@ -23,6 +23,8 @@ from typing import (
     cast,
 )
 
+total_tflops = 0 # To keep track of the total amount of tflops
+
 import psutil
 import torch
 from huggingface_hub import HfApi
@@ -804,6 +806,10 @@ class DistributedTrainer:
         lr = self.lr_scheduler.get_last_lr()[0]
         remaining_steps = self.config.tokens.train_steps - self.iteration_step
         eta_seconds = int(remaining_steps * (elapsed_time_per_iteration_ms / 1000))
+
+        global total_tflops
+        total_tflops += model_tflops * (elapsed_time_per_iteration_ms / 1000) # Also added for counting logging total tflops
+
         basic_log_entries = [
             # LogItem("consumed_samples", self.consumed_train_samples, "human_format"),  # , "12d"),
             LogItem(
@@ -823,6 +829,8 @@ class DistributedTrainer:
             LogItem("model_tflops_per_gpu", model_tflops, "human_format"),  # , ".2f"),
             # LogItem("hardware_tflops_per_gpu", hardware_tflops, "human_format"),  # , ".2f"),
             LogItem("eta", str(datetime.timedelta(seconds=eta_seconds))),
+            LogItem("total_tflops_per_gpu", total_tflops, ".2f"),
+            
         ]
 
         def get_cpu_logitems():

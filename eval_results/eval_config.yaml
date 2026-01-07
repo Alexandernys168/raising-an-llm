@@ -1,0 +1,26 @@
+parallelism:
+  dp: 1
+  pp: 1
+  tp: 1
+batch_size: 16
+generation:
+  sampler: greedy
+  temperature: 0.0
+  top_k: 0
+  top_p: 1.0
+  n_samples: 1
+  seed: 42
+  use_cache: true
+tasks:
+  tasks: "custom|hellaswag_cf|0|1,custom|winogrande_cf|0|1,custom|piqa_cf|0|1,custom|arc_cf:easy|0|1,custom|arc_cf:challenge|0|1"
+  custom_tasks: null
+  max_samples: null
+  dataset_loading_processes: 8
+  multichoice_continuations_start_space: null
+  pairwise_tokenization: false
+logging:
+  local_output_path: /root/raising-an-llm/eval_results
+  save_details: true
+  push_results_to_hub: false
+  push_details_to_hub: false
+  push_results_to_tensorboard: false

@@ -1,0 +1,100 @@
+{"sentence_good": "The exercise ->", "sentence_bad": "-> exercise The", "label": 0, "UID": "11017"}
+{"sentence_good": "- Instruction include", "sentence_bad": "include Instruction -", "label": 0, "UID": "323"}
+{"sentence_good": "Sting repeatedly", "sentence_bad": "repeatedly Sting", "label": 0, "UID": "20482"}
+{"sentence_good": "- aquatic soil", "sentence_bad": "soil aquatic -", "label": 0, "UID": "18022"}
+{"sentence_good": ", when Price", "sentence_bad": "Price when ,", "label": 0, "UID": "5905"}
+{"sentence_good": "Goring Name Meaning", "sentence_bad": "Meaning Name Goring", "label": 0, "UID": "17137"}
+{"sentence_good": "The Law", "sentence_bad": "Law The", "label": 0, "UID": "4638"}
+{"sentence_good": "- Open a bank branch assignment", "sentence_bad": "assignment branch bank a Open -", "label": 0, "UID": "21540"}
+{"sentence_good": "Take dozens.", "sentence_bad": "dozens. Take", "label": 0, "UID": "21246"}
+{"sentence_good": "Their logic?", "sentence_bad": "logic? Their", "label": 0, "UID": "10441"}
+{"sentence_good": "Treasures text book site", "sentence_bad": "site book text Treasures", "label": 0, "UID": "12259"}
+{"sentence_good": "Lock has cast iron bridge", "sentence_bad": "bridge iron cast has Lock", "label": 0, "UID": "5721"}
+{"sentence_good": "By Roger Pond", "sentence_bad": "Pond Roger By", "label": 0, "UID": "11618"}
+{"sentence_good": "Understanding Bond Calls", "sentence_bad": "Calls Bond Understanding", "label": 0, "UID": "14177"}
+{"sentence_good": "# Iris dataset", "sentence_bad": "dataset Iris #", "label": 0, "UID": "6880"}
+{"sentence_good": "Digital Sidcot – Cyber Security", "sentence_bad": "Security Cyber – Sidcot Digital", "label": 0, "UID": "2093"}
+{"sentence_good": "We’d gather —", "sentence_bad": "— gather We’d", "label": 0, "UID": "8584"}
+{"sentence_good": "On all subsequent", "sentence_bad": "subsequent all On", "label": 0, "UID": "1127"}
+{"sentence_good": "PYC4229 Somatic Psychology", "sentence_bad": "Psychology Somatic PYC4229", "label": 0, "UID": "8839"}
+{"sentence_good": "|Carries||A100 Tower Bridge Road", "sentence_bad": "Road Bridge Tower |Carries||A100", "label": 0, "UID": "4687"}
+{"sentence_good": "British population trend: possibly increasing", "sentence_bad": "increasing possibly trend: population British", "label": 0, "UID": "13805"}
+{"sentence_good": "Return to About Mormons home", "sentence_bad": "home Mormons About to Return", "label": 0, "UID": "21312"}
+{"sentence_good": "LS: Child Marriage Box 3", "sentence_bad": "3 Box Marriage Child LS:", "label": 0, "UID": "10064"}
+{"sentence_good": "- Social Media", "sentence_bad": "Media Social -", "label": 0, "UID": "14103"}
+{"sentence_good": "This very useful", "sentence_bad": "useful very This", "label": 0, "UID": "15303"}
+{"sentence_good": "- loss of sites.", "sentence_bad": "sites. of loss -", "label": 0, "UID": "489"}
+{"sentence_good": "English punishment 1656-Quaker whipped behind wagon", "sentence_bad": "wagon behind whipped 1656-Quaker punishment English", "label": 0, "UID": "1168"}
+{"sentence_good": "Download Data provided by OpenISBN Project and others:", "sentence_bad": "others: and Project OpenISBN by provided Data Download", "label": 0, "UID": "14841"}
+{"sentence_good": "In the Japanese Style", "sentence_bad": "Style Japanese the In", "label": 0, "UID": "11737"}
+{"sentence_good": "More...", "sentence_bad": "BAD: More...", "label": 0, "UID": "5291"}
+{"sentence_good": "Tutor-marked Question Paper", "sentence_bad": "Paper Question Tutor-marked", "label": 0, "UID": "1005"}
+{"sentence_good": "How dows Stackz support learning of the Japanese language?", "sentence_bad": "language? Japanese the of learning support Stackz dows How", "label": 0, "UID": "17914"}
+{"sentence_good": "Fun Pumpkin Facts:", "sentence_bad": "Facts: Pumpkin Fun", "label": 0, "UID": "9565"}
+{"sentence_good": "How Joinery Works", "sentence_bad": "Works Joinery How", "label": 0, "UID": "7185"}
+{"sentence_good": "and:", "sentence_bad": "BAD: and:", "label": 0, "UID": "397"}
+{"sentence_good": "Type of Item", "sentence_bad": "Item of Type", "label": 0, "UID": "21899"}
+{"sentence_good": "\"- Slajov Zizek", "sentence_bad": "Zizek Slajov \"-", "label": 0, "UID": "10922"}
+{"sentence_good": "- Train city department Zero Waste Coordinators.", "sentence_bad": "Coordinators. Waste Zero department city Train -", "label": 0, "UID": "6900"}
+{"sentence_good": "View original post 174 more words", "sentence_bad": "words more 174 post original View", "label": 0, "UID": "7839"}
+{"sentence_good": "- The Busy Bugs Bank", "sentence_bad": "Bank Bugs Busy The -", "label": 0, "UID": "20027"}
+{"sentence_good": "College and Department", "sentence_bad": "Department and College", "label": 0, "UID": "4747"}
+{"sentence_good": "List of Specific Skills", "sentence_bad": "Skills Specific of List", "label": 0, "UID": "19117"}
+{"sentence_good": "American Spring at HumanThread gallery for peace, arts, & education", "sentence_bad": "education & arts, peace, for gallery HumanThread at Spring American", "label": 0, "UID": "687"}
+{"sentence_good": "Answers 1Add Yours", "sentence_bad": "Yours 1Add Answers", "label": 0, "UID": "19324"}
+{"sentence_good": "its common name).", "sentence_bad": "name). common its", "label": 0, "UID": "775"}
+{"sentence_good": "FASD Day Packet:", "sentence_bad": "Packet: Day FASD", "label": 0, "UID": "1243"}
+{"sentence_good": "rsnorman at mediaone.net", "sentence_bad": "mediaone.net at rsnorman", "label": 0, "UID": "21612"}
+{"sentence_good": "in Daisy Hill near Buhot Creek on mid summer Dec 2008.", "sentence_bad": "2008. Dec summer mid on Creek Buhot near Hill Daisy in", "label": 0, "UID": "18227"}
+{"sentence_good": "The simple steps in this book help build writing confidents\".", "sentence_bad": "confidents\". writing build help book this in steps simple The", "label": 0, "UID": "17029"}
+{"sentence_good": "- Change the solution daily.", "sentence_bad": "daily. solution the Change -", "label": 0, "UID": "21259"}
+{"sentence_good": "(350K MP3)", "sentence_bad": "MP3) (350K", "label": 0, "UID": "19183"}
+{"sentence_good": "by John Goodman", "sentence_bad": "Goodman John by", "label": 0, "UID": "2270"}
+{"sentence_good": "Download preview PDF.", "sentence_bad": "PDF. preview Download", "label": 0, "UID": "14478"}
+{"sentence_good": "Ono Ha Ittō Ryū", "sentence_bad": "Ryū Ittō Ha Ono", "label": 0, "UID": "11669"}
+{"sentence_good": "Cure of diseased from disease.”", "sentence_bad": "disease.” from diseased of Cure", "label": 0, "UID": "18700"}
+{"sentence_good": "It rushed, but where is the eagle opponent, then become Eagle meal.", "sentence_bad": "meal. Eagle become then opponent, eagle the is where but rushed, It", "label": 0, "UID": "18214"}
+{"sentence_good": "Canada essay equality masters dissertation proposal structure zones essay on leadership development council literary analysis essay on character youtube automated.", "sentence_bad": "automated. youtube character on essay analysis literary council development leadership on essay zones structure proposal dissertation masters equality essay Canada", "label": 0, "UID": "12458"}
+{"sentence_good": "Dark past has taught us,", "sentence_bad": "us, taught has past Dark", "label": 0, "UID": "17668"}
+{"sentence_good": "Few lived here.", "sentence_bad": "here. lived Few", "label": 0, "UID": "3480"}
+{"sentence_good": "Prepared for ASCM630.9040, Professor Charles Carey", "sentence_bad": "Carey Charles Professor ASCM630.9040, for Prepared", "label": 0, "UID": "7272"}
+{"sentence_good": "At all to have no other intent:", "sentence_bad": "intent: other no have to all At", "label": 0, "UID": "15151"}
+{"sentence_good": "be tender to touch.", "sentence_bad": "touch. to tender be", "label": 0, "UID": "16023"}
+{"sentence_good": "thing in basic science.\"", "sentence_bad": "science.\" basic in thing", "label": 0, "UID": "10900"}
+{"sentence_good": "- Sell a put option", "sentence_bad": "option put a Sell -", "label": 0, "UID": "6637"}
+{"sentence_good": "The name was translated.", "sentence_bad": "translated. was name The", "label": 0, "UID": "11727"}
+{"sentence_good": "|1974 S Proof||2,612,568|", "sentence_bad": "Proof||2,612,568| S |1974", "label": 0, "UID": "4634"}
+{"sentence_good": "By RUNOKO RASHIDI", "sentence_bad": "RASHIDI RUNOKO By", "label": 0, "UID": "20858"}
+{"sentence_good": "Share to Facebook", "sentence_bad": "Facebook to Share", "label": 0, "UID": "13506"}
+{"sentence_good": "They formulate four questions about context are particularly important:", "sentence_bad": "important: particularly are context about questions four formulate They", "label": 0, "UID": "12743"}
+{"sentence_good": "By Tomasz Pezold", "sentence_bad": "Pezold Tomasz By", "label": 0, "UID": "16423"}
+{"sentence_good": "· Acid reflux", "sentence_bad": "reflux Acid ·", "label": 0, "UID": "6814"}
+{"sentence_good": "A browsing context has an associated", "sentence_bad": "associated an has context browsing A", "label": 0, "UID": "19762"}
+{"sentence_good": "It taxed all imported goods.", "sentence_bad": "goods. imported all taxed It", "label": 0, "UID": "10660"}
+{"sentence_good": "Population tendency: Stable", "sentence_bad": "Stable tendency: Population", "label": 0, "UID": "2606"}
+{"sentence_good": "TIP NO.", "sentence_bad": "NO. TIP", "label": 0, "UID": "3059"}
+{"sentence_good": "Sunstein: Constitution does not bar sensible gun rules", "sentence_bad": "rules gun sensible bar not does Constitution Sunstein:", "label": 0, "UID": "11605"}
+{"sentence_good": "Are there alternatives to accepting introduction into California?", "sentence_bad": "California? into introduction accepting to alternatives there Are", "label": 0, "UID": "7438"}
+{"sentence_good": "Photo: Themis Trading", "sentence_bad": "Trading Themis Photo:", "label": 0, "UID": "15226"}
+{"sentence_good": "While in Turkey over the centuries Marq contact with the British at the start of this area used the spelling might be a horses.", "sentence_bad": "horses. a be might spelling the used area this of start the at British the with contact Marq centuries the over Turkey in While", "label": 0, "UID": "8815"}
+{"sentence_good": "A LOOK AT PESTICEDS", "sentence_bad": "PESTICEDS AT LOOK A", "label": 0, "UID": "8387"}
+{"sentence_good": "Or simply to make sense of real anime voices?", "sentence_bad": "voices? anime real of sense make to simply Or", "label": 0, "UID": "18158"}
+{"sentence_good": "- Conceptual design", "sentence_bad": "design Conceptual -", "label": 0, "UID": "17351"}
+{"sentence_good": "Atmosphere/water extraction products?", "sentence_bad": "products? extraction Atmosphere/water", "label": 0, "UID": "17995"}
+{"sentence_good": "Settings may change.", "sentence_bad": "change. may Settings", "label": 0, "UID": "1423"}
+{"sentence_good": "World Philosophy Day Observances", "sentence_bad": "Observances Day Philosophy World", "label": 0, "UID": "9695"}
+{"sentence_good": "- Have ingrown toe nails?", "sentence_bad": "nails? toe ingrown Have -", "label": 0, "UID": "10713"}
+{"sentence_good": "Date With History: Hiroshima", "sentence_bad": "Hiroshima History: With Date", "label": 0, "UID": "675"}
+{"sentence_good": "Ganges Water Machine: Designing New India’s Ancient River", "sentence_bad": "River Ancient India’s New Designing Machine: Water Ganges", "label": 0, "UID": "16660"}
+{"sentence_good": "12 new cloud types gain recognition in the International Cloud Atlas", "sentence_bad": "Atlas Cloud International the in recognition gain types cloud new 12", "label": 0, "UID": "12324"}
+{"sentence_good": "from the urine.", "sentence_bad": "urine. the from", "label": 0, "UID": "11784"}
+{"sentence_good": "Subjects of the study help essays - you", "sentence_bad": "you - essays help study the of Subjects", "label": 0, "UID": "32"}
+{"sentence_good": "Random attacks on the other in their community were", "sentence_bad": "were community their in other the on attacks Random", "label": 0, "UID": "16332"}
+{"sentence_good": "Putting the Unity in Community", "sentence_bad": "Community in Unity the Putting", "label": 0, "UID": "764"}
+{"sentence_good": "They created many barriers vintage lingerie - volume 6 black voters and had several regulations including banning interracial marriage and providing rosa parks hobbies as an adult segregated school systems.", "sentence_bad": "systems. school segregated adult an as hobbies parks rosa providing and marriage interracial banning including regulations several had and voters black 6 volume - lingerie vintage barriers many created They", "label": 0, "UID": "8069"}
+{"sentence_good": "This activity is full of computation practice.", "sentence_bad": "practice. computation of full is activity This", "label": 0, "UID": "11602"}
+{"sentence_good": "(defun fn (...) ...) ; interpreted definition for fn", "sentence_bad": "fn for definition interpreted ; ...) (...) fn (defun", "label": 0, "UID": "3859"}
+{"sentence_good": "Specify geometry to describe all vertices precisely.", "sentence_bad": "precisely. vertices all describe to geometry Specify", "label": 0, "UID": "16157"}
+{"sentence_good": "Laura Numeroff.", "sentence_bad": "Numeroff. Laura", "label": 0, "UID": "7866"}
+{"sentence_good": "This is Highway Code rule 99:", "sentence_bad": "99: rule Code Highway is This", "label": 0, "UID": "19240"}
+{"sentence_good": "OK, lets try another dictionary…” The same thing!", "sentence_bad": "thing! same The dictionary…” another try lets OK,", "label": 0, "UID": "14373"}

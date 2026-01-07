@@ -1,0 +1,1120 @@
+hf_checkpoints_baseline/1st/1000
+### AVERAGE ACCURACY
+51.57
+
+hf_checkpoints_baseline/1st/2000
+### AVERAGE ACCURACY
+52.87
+
+hf_checkpoints_baseline/1st/3000
+### AVERAGE ACCURACY
+54.21
+
+hf_checkpoints_baseline/1st/4000
+### AVERAGE ACCURACY
+55.40
+
+hf_checkpoints_baseline/1st/5000
+### AVERAGE ACCURACY
+56.76
+
+hf_checkpoints_baseline/1st/6000
+### AVERAGE ACCURACY
+56.81
+
+hf_checkpoints_baseline/1st/7000
+### AVERAGE ACCURACY
+56.63
+
+hf_checkpoints_baseline/1st/8000
+### AVERAGE ACCURACY
+57.45
+
+hf_checkpoints_baseline/1st/9000
+### AVERAGE ACCURACY
+57.75
+
+hf_checkpoints_baseline/1st/10000
+### AVERAGE ACCURACY
+57.07
+
+hf_checkpoints_baseline/2nd/1000
+### AVERAGE ACCURACY
+59.63
+
+hf_checkpoints_baseline/2nd/2000
+### AVERAGE ACCURACY
+60.06
+
+hf_checkpoints_baseline/2nd/3000
+### AVERAGE ACCURACY
+59.49
+
+hf_checkpoints_baseline/2nd/4000
+### AVERAGE ACCURACY
+59.86
+
+hf_checkpoints_baseline/2nd/5000
+### AVERAGE ACCURACY
+58.52
+
+hf_checkpoints_baseline/2nd/6000
+### AVERAGE ACCURACY
+58.58
+
+hf_checkpoints_baseline/2nd/7000
+### AVERAGE ACCURACY
+58.33
+
+hf_checkpoints_baseline/2nd/8000
+### AVERAGE ACCURACY
+59.28
+
+hf_checkpoints_baseline/2nd/9000
+### AVERAGE ACCURACY
+58.30
+
+hf_checkpoint_baseline/2nd/10000
+### AVERAGE ACCURACY
+58.18
+
+hf_checkpoints_baseline/3rd/1000
+### AVERAGE ACCURACY
+60.45
+
+hf_checkpoints_baseline/3rd/2000
+### AVERAGE ACCURACY
+60.22
+
+hf_checkpoints_baseline/3rd/3000
+### AVERAGE ACCURACY
+59.72
+
+hf_checkpoints_baseline/3rd/4000
+### AVERAGE ACCURACY
+59.44
+
+hf_checkpoints_baseline/3rd/5000
+### AVERAGE ACCURACY
+59.19
+
+hf_checkpoints_baseline/3rd/6000
+### AVERAGE ACCURACY
+59.28
+
+hf_checkpoints_baseline/3rd/7000
+### AVERAGE ACCURACY
+58.68
+
+hf_checkpoints_baseline/3rd/8000
+### AVERAGE ACCURACY
+59.01
+
+hf_checkpoints_baseline/3rd/9000
+### AVERAGE ACCURACY
+58.04
+
+hf_checkpoint_baseline/3rd/10000
+### AVERAGE ACCURACY
+58.11
+
+hf_checkpoints_baseline/4th/1000
+### AVERAGE ACCURACY
+61.24
+
+hf_checkpoints_baseline/4th/2000
+### AVERAGE ACCURACY
+62.10
+
+hf_checkpoints_baseline/4th/3000
+### AVERAGE ACCURACY
+64.01
+
+hf_checkpoints_baseline/4th/4000
+### AVERAGE ACCURACY
+63.50
+
+hf_checkpoints_baseline/4th/5000
+### AVERAGE ACCURACY
+64.28
+
+hf_checkpoints_baseline/4th/6000
+### AVERAGE ACCURACY
+65.04
+
+hf_checkpoints_baseline/4th/7000
+### AVERAGE ACCURACY
+65.15
+
+hf_checkpoints_baseline/4th/8000
+### AVERAGE ACCURACY
+64.49
+
+hf_checkpoints_baseline/4th/9000
+### AVERAGE ACCURACY
+63.52
+
+hf_checkpoints_baseline/4th/10000
+### AVERAGE ACCURACY
+64.39
+
+hf_checkpoints_mnll/2nd/1000
+### AVERAGE ACCURACY
+57.29
+
+hf_checkpoints_mnll/2nd/2000
+### AVERAGE ACCURACY
+58.18
+
+hf_checkpoints_mnll/2nd/3000
+### AVERAGE ACCURACY
+58.25
+
+hf_checkpoints_mnll/2nd/4000
+### AVERAGE ACCURACY
+58.22
+
+hf_checkpoints_mnll/2nd/5000
+### AVERAGE ACCURACY
+57.91
+
+hf_checkpoints_mnll/2nd/6000
+### AVERAGE ACCURACY
+58.43
+
+hf_checkpoints_mnll/2nd/7000
+### AVERAGE ACCURACY
+57.25
+
+hf_checkpoints_mnll/2nd/8000
+### AVERAGE ACCURACY
+57.47
+
+hf_checkpoints_mnll/2nd/9000
+### AVERAGE ACCURACY
+56.87
+
+hf_checkpoint_mnll/2nd/10000
+### AVERAGE ACCURACY
+58.60
+
+hf_checkpoints_mnll/3rd/1000
+### AVERAGE ACCURACY
+61.31
+
+hf_checkpoints_mnll/3rd/2000
+### AVERAGE ACCURACY
+60.02
+
+hf_checkpoints_mnll/3rd/3000
+### AVERAGE ACCURACY
+61.73
+
+hf_checkpoints_mnll/3rd/4000
+### AVERAGE ACCURACY
+59.81
+
+hf_checkpoints_mnll/3rd/5000
+### AVERAGE ACCURACY
+59.91
+
+hf_checkpoints_mnll/3rd/6000
+### AVERAGE ACCURACY
+58.61
+
+hf_checkpoints_mnll/3rd/7000
+### AVERAGE ACCURACY
+58.40
+
+hf_checkpoints_mnll/3rd/8000
+### AVERAGE ACCURACY
+58.31
+
+hf_checkpoints_mnll/3rd/9000
+### AVERAGE ACCURACY
+58.32
+
+hf_checkpoint_mnll/3rd/10000
+### AVERAGE ACCURACY
+58.78
+
+hf_checkpoints_mnll/4th/1000
+### AVERAGE ACCURACY
+63.11
+
+hf_checkpoints_mnll/4th/2000
+### AVERAGE ACCURACY
+60.87
+
+hf_checkpoints_mnll/4th/3000
+### AVERAGE ACCURACY
+58.72
+
+hf_checkpoints_mnll/4th/4000
+### AVERAGE ACCURACY
+59.19
+
+hf_checkpoints_mnll/4th/5000
+### AVERAGE ACCURACY
+59.11
+
+hf_checkpoints_mnll/4th/6000
+### AVERAGE ACCURACY
+58.75
+
+hf_checkpoints_mnll/4th/7000
+### AVERAGE ACCURACY
+57.72
+
+hf_checkpoints_mnll/4th/8000
+### AVERAGE ACCURACY
+56.91
+
+hf_checkpoints_mnll/4th/9000
+### AVERAGE ACCURACY
+56.85
+
+hf_checkpoint_mnll/4th/10000
+### AVERAGE ACCURACY
+57.14
+
+hf_checkpoints_mnll_E_EM_EMH/2nd/1000
+### AVERAGE ACCURACY
+57.20
+
+hf_checkpoints_mnll_E_EM_EMH/2nd/2000
+### AVERAGE ACCURACY
+58.18
+
+hf_checkpoints_mnll_E_EM_EMH/2nd/3000
+### AVERAGE ACCURACY
+58.32
+
+hf_checkpoints_mnll_E_EM_EMH/2nd/4000
+### AVERAGE ACCURACY
+58.13
+
+hf_checkpoints_mnll_E_EM_EMH/2nd/5000
+### AVERAGE ACCURACY
+57.62
+
+hf_checkpoints_mnll_E_EM_EMH/2nd/6000
+### AVERAGE ACCURACY
+58.24
+
+hf_checkpoints_mnll_E_EM_EMH/2nd/7000
+### AVERAGE ACCURACY
+57.84
+
+hf_checkpoints_mnll_E_EM_EMH/2nd/8000
+### AVERAGE ACCURACY
+57.71
+
+hf_checkpoints_mnll_E_EM_EMH/2nd/9000
+### AVERAGE ACCURACY
+57.48
+
+hf_checkpoint_mnll_E_EM_EMH/2nd/10000
+### AVERAGE ACCURACY
+58.31
+
+hf_checkpoints_mnll_E_EM_EMH/3rd/1000
+### AVERAGE ACCURACY
+61.14
+
+hf_checkpoints_mnll_E_EM_EMH/3rd/2000
+### AVERAGE ACCURACY
+62.32
+
+hf_checkpoints_mnll_E_EM_EMH/3rd/3000
+### AVERAGE ACCURACY
+62.04
+
+hf_checkpoints_mnll_E_EM_EMH/3rd/4000
+### AVERAGE ACCURACY
+62.42
+
+hf_checkpoints_mnll_E_EM_EMH/3rd/5000
+### AVERAGE ACCURACY
+62.16
+
+hf_checkpoints_mnll_E_EM_EMH/3rd/6000
+### AVERAGE ACCURACY
+61.92
+
+hf_checkpoints_mnll_E_EM_EMH/3rd/7000
+### AVERAGE ACCURACY
+63.24
+
+hf_checkpoints_mnll_E_EM_EMH/3rd/8000
+### AVERAGE ACCURACY
+62.49
+
+hf_checkpoints_mnll_E_EM_EMH/3rd/9000
+### AVERAGE ACCURACY
+62.37
+
+hf_checkpoint_mnll_E_EM_EMH/3rd/10000
+### AVERAGE ACCURACY
+61.92
+
+hf_checkpoints_mnll_E_EM_EMH/4th/1000
+### AVERAGE ACCURACY
+62.51
+
+hf_checkpoints_mnll_E_EM_EMH/4th/2000
+### AVERAGE ACCURACY
+63.58
+
+hf_checkpoints_mnll_E_EM_EMH/4th/3000
+### AVERAGE ACCURACY
+64.81
+
+hf_checkpoints_mnll_E_EM_EMH/4th/4000
+### AVERAGE ACCURACY
+64.20
+
+hf_checkpoints_mnll_E_EM_EMH/4th/5000
+### AVERAGE ACCURACY
+64.47
+
+hf_checkpoints_mnll_E_EM_EMH/4th/6000
+### AVERAGE ACCURACY
+64.92
+
+hf_checkpoints_mnll_E_EM_EMH/4th/7000
+### AVERAGE ACCURACY
+64.23
+
+hf_checkpoints_mnll_E_EM_EMH/4th/8000
+### AVERAGE ACCURACY
+63.99
+
+hf_checkpoints_mnll_E_EM_EMH/4th/9000
+### AVERAGE ACCURACY
+64.90
+
+hf_checkpoint_mnll_E_EM_EMH/4th/10000
+### AVERAGE ACCURACY
+63.47
+
+hf_checkpoints_mnll_E_EM_EMH_Sorted/2nd/1000
+### AVERAGE ACCURACY
+56.38
+
+hf_checkpoints_mnll_E_EM_EMH_Sorted/2nd/2000
+### AVERAGE ACCURACY
+57.31
+
+hf_checkpoints_mnll_E_EM_EMH_Sorted/2nd/3000
+### AVERAGE ACCURACY
+56.24
+
+hf_checkpoints_mnll_E_EM_EMH_Sorted/2nd/4000
+### AVERAGE ACCURACY
+59.06
+
+hf_checkpoints_mnll_E_EM_EMH_Sorted/2nd/5000
+### AVERAGE ACCURACY
+56.78
+
+hf_checkpoints_mnll_E_EM_EMH_Sorted/2nd/6000
+### AVERAGE ACCURACY
+56.93
+
+hf_checkpoints_mnll_E_EM_EMH_Sorted/2nd/7000
+### AVERAGE ACCURACY
+56.96
+
+hf_checkpoints_mnll_E_EM_EMH_Sorted/2nd/8000
+### AVERAGE ACCURACY
+57.54
+
+hf_checkpoints_mnll_E_EM_EMH_Sorted/2nd/9000
+### AVERAGE ACCURACY
+57.05
+
+hf_checkpoint_mnll_E_EM_EMH_Sorted/2nd/10000
+### AVERAGE ACCURACY
+57.70
+
+hf_checkpoints_mnll_E_EM_EMH_Sorted/3rd/1000
+### AVERAGE ACCURACY
+61.93
+
+hf_checkpoints_mnll_E_EM_EMH_Sorted/3rd/2000
+### AVERAGE ACCURACY
+62.18
+
+hf_checkpoints_mnll_E_EM_EMH_Sorted/3rd/3000
+### AVERAGE ACCURACY
+62.77
+
+hf_checkpoints_mnll_E_EM_EMH_Sorted/3rd/4000
+### AVERAGE ACCURACY
+63.16
+
+hf_checkpoints_mnll_E_EM_EMH_Sorted/3rd/5000
+### AVERAGE ACCURACY
+62.67
+
+hf_checkpoints_mnll_E_EM_EMH_Sorted/3rd/6000
+### AVERAGE ACCURACY
+62.36
+
+hf_checkpoints_mnll_E_EM_EMH_Sorted/3rd/7000
+### AVERAGE ACCURACY
+61.97
+
+hf_checkpoints_mnll_E_EM_EMH_Sorted/3rd/8000
+### AVERAGE ACCURACY
+61.40
+
+hf_checkpoints_mnll_E_EM_EMH_Sorted/3rd/9000
+### AVERAGE ACCURACY
+62.10
+
+hf_checkpoint_mnll_E_EM_EMH_Sorted/3rd/10000
+### AVERAGE ACCURACY
+61.90
+
+hf_checkpoints_mnll_E_EM_EMH_Sorted/4th/1000
+### AVERAGE ACCURACY
+61.90
+
+hf_checkpoints_mnll_E_EM_EMH_Sorted/4th/2000
+### AVERAGE ACCURACY
+64.63
+
+hf_checkpoints_mnll_E_EM_EMH_Sorted/4th/3000
+### AVERAGE ACCURACY
+65.50
+
+hf_checkpoints_mnll_E_EM_EMH_Sorted/4th/4000
+### AVERAGE ACCURACY
+66.13
+
+hf_checkpoints_mnll_E_EM_EMH_Sorted/4th/5000
+### AVERAGE ACCURACY
+64.84
+
+hf_checkpoints_mnll_E_EM_EMH_Sorted/4th/6000
+### AVERAGE ACCURACY
+66.24
+
+hf_checkpoints_mnll_E_EM_EMH_Sorted/4th/7000
+### AVERAGE ACCURACY
+65.92
+
+hf_checkpoints_mnll_E_EM_EMH_Sorted/4th/8000
+### AVERAGE ACCURACY
+67.35
+
+hf_checkpoints_mnll_E_EM_EMH_Sorted/4th/9000
+### AVERAGE ACCURACY
+66.40
+
+hf_checkpoint_mnll_E_EM_EMH_Sorted/4th/10000
+### AVERAGE ACCURACY
+65.25
+
+hf_checkpoints_mnll_Sorted/2nd/1000
+### AVERAGE ACCURACY
+56.49
+
+hf_checkpoints_mnll_Sorted/2nd/2000
+### AVERAGE ACCURACY
+57.29
+
+hf_checkpoints_mnll_Sorted/2nd/3000
+### AVERAGE ACCURACY
+56.17
+
+hf_checkpoints_mnll_Sorted/2nd/4000
+### AVERAGE ACCURACY
+59.07
+
+hf_checkpoints_mnll_Sorted/2nd/5000
+### AVERAGE ACCURACY
+57.02
+
+hf_checkpoints_mnll_Sorted/2nd/6000
+### AVERAGE ACCURACY
+57.23
+
+hf_checkpoints_mnll_Sorted/2nd/7000
+### AVERAGE ACCURACY
+56.96
+
+hf_checkpoints_mnll_Sorted/2nd/8000
+### AVERAGE ACCURACY
+57.25
+
+hf_checkpoints_mnll_Sorted/2nd/9000
+### AVERAGE ACCURACY
+57.05
+
+hf_checkpoint_mnll_Sorted/2nd/10000
+### AVERAGE ACCURACY
+56.87
+
+hf_checkpoints_mnll_Sorted/3rd/1000
+### AVERAGE ACCURACY
+61.64
+
+hf_checkpoints_mnll_Sorted/3rd/2000
+### AVERAGE ACCURACY
+63.08
+
+hf_checkpoints_mnll_Sorted/3rd/3000
+### AVERAGE ACCURACY
+61.37
+
+hf_checkpoints_mnll_Sorted/3rd/4000
+### AVERAGE ACCURACY
+62.01
+
+hf_checkpoints_mnll_Sorted/3rd/5000
+### AVERAGE ACCURACY
+58.81
+
+hf_checkpoints_mnll_Sorted/3rd/6000
+### AVERAGE ACCURACY
+59.46
+
+hf_checkpoints_mnll_Sorted/3rd/7000
+### AVERAGE ACCURACY
+58.82
+
+hf_checkpoints_mnll_Sorted/3rd/8000
+### AVERAGE ACCURACY
+58.73
+
+hf_checkpoints_mnll_Sorted/3rd/9000
+### AVERAGE ACCURACY
+58.02
+
+hf_checkpoint_mnll_Sorted/3rd/10000
+### AVERAGE ACCURACY
+57.66
+
+hf_checkpoints_mnll_Sorted/4th/1000
+### AVERAGE ACCURACY
+61.78
+
+hf_checkpoints_mnll_Sorted/4th/2000
+### AVERAGE ACCURACY
+60.81
+
+hf_checkpoints_mnll_Sorted/4th/3000
+### AVERAGE ACCURACY
+60.72
+
+hf_checkpoints_mnll_Sorted/4th/4000
+### AVERAGE ACCURACY
+59.61
+
+hf_checkpoints_mnll_Sorted/4th/5000
+### AVERAGE ACCURACY
+58.25
+
+hf_checkpoints_mnll_Sorted/4th/6000
+### AVERAGE ACCURACY
+58.93
+
+hf_checkpoints_mnll_Sorted/4th/7000
+### AVERAGE ACCURACY
+59.36
+
+hf_checkpoints_mnll_Sorted/4th/8000
+### AVERAGE ACCURACY
+58.33
+
+hf_checkpoints_mnll_Sorted/4th/9000
+### AVERAGE ACCURACY
+58.28
+
+hf_checkpoint_mnll_Sorted/4th/10000
+### AVERAGE ACCURACY
+58.40
+
+hf_checkpoints_Original/2nd/1000
+### AVERAGE ACCURACY
+60.72
+
+hf_checkpoints_Original/2nd/2000
+### AVERAGE ACCURACY
+59.74
+
+hf_checkpoints_Original/2nd/3000
+### AVERAGE ACCURACY
+59.58
+
+hf_checkpoints_Original/2nd/4000
+### AVERAGE ACCURACY
+58.85
+
+hf_checkpoints_Original/2nd/5000
+### AVERAGE ACCURACY
+56.58
+
+hf_checkpoints_Original/2nd/6000
+### AVERAGE ACCURACY
+56.49
+
+hf_checkpoints_Original/2nd/7000
+### AVERAGE ACCURACY
+55.55
+
+hf_checkpoints_Original/2nd/8000
+### AVERAGE ACCURACY
+56.90
+
+hf_checkpoints_Original/2nd/9000
+### AVERAGE ACCURACY
+56.96
+
+hf_checkpoint_Original/2nd/10000
+### AVERAGE ACCURACY
+56.81
+
+hf_checkpoints_Original/3rd/1000
+### AVERAGE ACCURACY
+58.70
+
+hf_checkpoints_Original/3rd/2000
+### AVERAGE ACCURACY
+57.06
+
+hf_checkpoints_Original/3rd/3000
+### AVERAGE ACCURACY
+56.78
+
+hf_checkpoints_Original/3rd/4000
+### AVERAGE ACCURACY
+56.25
+
+hf_checkpoints_Original/3rd/5000
+### AVERAGE ACCURACY
+55.71
+
+hf_checkpoints_Original/3rd/6000
+### AVERAGE ACCURACY
+54.40
+
+hf_checkpoints_Original/3rd/7000
+### AVERAGE ACCURACY
+54.75
+
+hf_checkpoints_Original/3rd/8000
+### AVERAGE ACCURACY
+54.66
+
+hf_checkpoints_Original/3rd/9000
+### AVERAGE ACCURACY
+55.10
+
+hf_checkpoint_Original/3rd/10000
+### AVERAGE ACCURACY
+54.92
+
+hf_checkpoints_Original/4th/1000
+### AVERAGE ACCURACY
+58.13
+
+hf_checkpoints_Original/4th/2000
+### AVERAGE ACCURACY
+55.84
+
+hf_checkpoints_Original/4th/3000
+### AVERAGE ACCURACY
+55.57
+
+hf_checkpoints_Original/4th/4000
+### AVERAGE ACCURACY
+54.89
+
+hf_checkpoints_Original/4th/5000
+### AVERAGE ACCURACY
+54.84
+
+hf_checkpoints_Original/4th/6000
+### AVERAGE ACCURACY
+54.51
+
+hf_checkpoints_Original/4th/7000
+### AVERAGE ACCURACY
+54.60
+
+hf_checkpoints_Original/4th/8000
+### AVERAGE ACCURACY
+53.40
+
+hf_checkpoints_Original/4th/9000
+### AVERAGE ACCURACY
+53.72
+
+hf_checkpoint_Original/4th/10000
+### AVERAGE ACCURACY
+53.54
+
+hf_checkpoints_Original_E_EM_EMH/2nd/1000
+### AVERAGE ACCURACY
+58.83
+
+hf_checkpoints_Original_E_EM_EMH/2nd/2000
+### AVERAGE ACCURACY
+58.39
+
+hf_checkpoints_Original_E_EM_EMH/2nd/3000
+### AVERAGE ACCURACY
+59.25
+
+hf_checkpoints_Original_E_EM_EMH/2nd/4000
+### AVERAGE ACCURACY
+57.75
+
+hf_checkpoints_Original_E_EM_EMH/2nd/5000
+### AVERAGE ACCURACY
+57.99
+
+hf_checkpoints_Original_E_EM_EMH/2nd/6000
+### AVERAGE ACCURACY
+58.51
+
+hf_checkpoints_Original_E_EM_EMH/2nd/7000
+### AVERAGE ACCURACY
+57.78
+
+hf_checkpoints_Original_E_EM_EMH/2nd/8000
+### AVERAGE ACCURACY
+56.59
+
+hf_checkpoints_Original_E_EM_EMH/2nd/9000
+### AVERAGE ACCURACY
+56.98
+
+hf_checkpoint_Original_E_EM_EMH/2nd/10000
+### AVERAGE ACCURACY
+56.63
+
+hf_checkpoints_Original_E_EM_EMH/3rd/1000
+### AVERAGE ACCURACY
+58.78
+
+hf_checkpoints_Original_E_EM_EMH/3rd/2000
+### AVERAGE ACCURACY
+60.97
+
+hf_checkpoints_Original_E_EM_EMH/3rd/3000
+### AVERAGE ACCURACY
+60.63
+
+hf_checkpoints_Original_E_EM_EMH/3rd/4000
+### AVERAGE ACCURACY
+61.67
+
+hf_checkpoints_Original_E_EM_EMH/3rd/5000
+### AVERAGE ACCURACY
+61.25
+
+hf_checkpoints_Original_E_EM_EMH/3rd/6000
+### AVERAGE ACCURACY
+60.57
+
+hf_checkpoints_Original_E_EM_EMH/3rd/7000
+### AVERAGE ACCURACY
+60.19
+
+hf_checkpoints_Original_E_EM_EMH/3rd/8000
+### AVERAGE ACCURACY
+60.72
+
+hf_checkpoints_Original_E_EM_EMH/3rd/9000
+### AVERAGE ACCURACY
+61.16
+
+hf_checkpoint_Original_E_EM_EMH/3rd/10000
+### AVERAGE ACCURACY
+60.14
+
+hf_checkpoints_Original_E_EM_EMH/4th/1000
+### AVERAGE ACCURACY
+61.76
+
+hf_checkpoints_Original_E_EM_EMH/4th/2000
+### AVERAGE ACCURACY
+63.83
+
+hf_checkpoints_Original_E_EM_EMH/4th/3000
+### AVERAGE ACCURACY
+64.39
+
+hf_checkpoints_Original_E_EM_EMH/4th/4000
+### AVERAGE ACCURACY
+64.49
+
+hf_checkpoints_Original_E_EM_EMH/4th/5000
+### AVERAGE ACCURACY
+65.31
+
+hf_checkpoints_Original_E_EM_EMH/4th/6000
+### AVERAGE ACCURACY
+65.28
+
+hf_checkpoints_Original_E_EM_EMH/4th/7000
+### AVERAGE ACCURACY
+64.93
+
+hf_checkpoints_Original_E_EM_EMH/4th/8000
+### AVERAGE ACCURACY
+63.84
+
+hf_checkpoints_Original_E_EM_EMH/4th/9000
+### AVERAGE ACCURACY
+64.56
+
+hf_checkpoint_Original_E_EM_EMH/4th/10000
+### AVERAGE ACCURACY
+63.65
+
+hf_checkpoints_Original_E_EM_EMH_Sorted/2nd/1000
+### AVERAGE ACCURACY
+57.07
+
+hf_checkpoints_Original_E_EM_EMH_Sorted/2nd/2000
+### AVERAGE ACCURACY
+57.51
+
+hf_checkpoints_Original_E_EM_EMH_Sorted/2nd/3000
+### AVERAGE ACCURACY
+58.34
+
+hf_checkpoints_Original_E_EM_EMH_Sorted/2nd/4000
+### AVERAGE ACCURACY
+57.67
+
+hf_checkpoints_Original_E_EM_EMH_Sorted/2nd/5000
+### AVERAGE ACCURACY
+56.81
+
+hf_checkpoints_Original_E_EM_EMH_Sorted/2nd/6000
+### AVERAGE ACCURACY
+56.04
+
+hf_checkpoints_Original_E_EM_EMH_Sorted/2nd/7000
+### AVERAGE ACCURACY
+56.32
+
+hf_checkpoints_Original_E_EM_EMH_Sorted/2nd/8000
+### AVERAGE ACCURACY
+55.87
+
+hf_checkpoints_Original_E_EM_EMH_Sorted/2nd/9000
+### AVERAGE ACCURACY
+55.74
+
+hf_checkpoint_Original_E_EM_EMH_Sorted/2nd/10000
+### AVERAGE ACCURACY
+55.13
+
+hf_checkpoints_Original_E_EM_EMH_Sorted/3rd/1000
+### AVERAGE ACCURACY
+59.18
+
+hf_checkpoints_Original_E_EM_EMH_Sorted/3rd/2000
+### AVERAGE ACCURACY
+60.51
+
+hf_checkpoints_Original_E_EM_EMH_Sorted/3rd/3000
+### AVERAGE ACCURACY
+60.75
+
+hf_checkpoints_Original_E_EM_EMH_Sorted/3rd/4000
+### AVERAGE ACCURACY
+60.50
+
+hf_checkpoints_Original_E_EM_EMH_Sorted/3rd/5000
+### AVERAGE ACCURACY
+60.01
+
+hf_checkpoints_Original_E_EM_EMH_Sorted/3rd/6000
+### AVERAGE ACCURACY
+59.70
+
+hf_checkpoints_Original_E_EM_EMH_Sorted/3rd/7000
+### AVERAGE ACCURACY
+60.03
+
+hf_checkpoints_Original_E_EM_EMH_Sorted/3rd/8000
+### AVERAGE ACCURACY
+58.79
+
+hf_checkpoints_Original_E_EM_EMH_Sorted/3rd/9000
+### AVERAGE ACCURACY
+58.99
+
+hf_checkpoint_Original_E_EM_EMH_Sorted/3rd/10000
+### AVERAGE ACCURACY
+57.61
+
+hf_checkpoints_Original_E_EM_EMH_Sorted/4th/1000
+### AVERAGE ACCURACY
+63.06
+
+hf_checkpoints_Original_E_EM_EMH_Sorted/4th/2000
+### AVERAGE ACCURACY
+63.99
+
+hf_checkpoints_Original_E_EM_EMH_Sorted/4th/3000
+### AVERAGE ACCURACY
+65.21
+
+hf_checkpoints_Original_E_EM_EMH_Sorted/4th/4000
+### AVERAGE ACCURACY
+66.44
+
+hf_checkpoints_Original_E_EM_EMH_Sorted/4th/5000
+### AVERAGE ACCURACY
+62.54
+
+hf_checkpoints_Original_E_EM_EMH_Sorted/4th/6000
+### AVERAGE ACCURACY
+66.00
+
+hf_checkpoints_Original_E_EM_EMH_Sorted/4th/7000
+### AVERAGE ACCURACY
+64.62
+
+hf_checkpoints_Original_E_EM_EMH_Sorted/4th/8000
+### AVERAGE ACCURACY
+62.94
+
+hf_checkpoints_Original_E_EM_EMH_Sorted/4th/9000
+### AVERAGE ACCURACY
+65.85
+
+hf_checkpoint_Original_E_EM_EMH_Sorted/4th/10000
+### AVERAGE ACCURACY
+63.65
+
+hf_checkpoints_Original_Sorted/2nd/1000
+### AVERAGE ACCURACY
+56.00
+
+hf_checkpoints_Original_Sorted/2nd/2000
+### AVERAGE ACCURACY
+55.50
+
+hf_checkpoints_Original_Sorted/2nd/3000
+### AVERAGE ACCURACY
+56.51
+
+hf_checkpoints_Original_Sorted/2nd/4000
+### AVERAGE ACCURACY
+56.13
+
+hf_checkpoints_Original_Sorted/2nd/5000
+### AVERAGE ACCURACY
+55.74
+
+hf_checkpoints_Original_Sorted/2nd/6000
+### AVERAGE ACCURACY
+55.19
+
+hf_checkpoints_Original_Sorted/2nd/7000
+### AVERAGE ACCURACY
+55.34
+
+hf_checkpoints_Original_Sorted/2nd/8000
+### AVERAGE ACCURACY
+54.72
+
+hf_checkpoints_Original_Sorted/2nd/9000
+### AVERAGE ACCURACY
+55.43
+
+hf_checkpoint_Original_Sorted/2nd/10000
+### AVERAGE ACCURACY
+55.71
+
+hf_checkpoints_Original_Sorted/3rd/1000
+### AVERAGE ACCURACY
+57.22
+
+hf_checkpoints_Original_Sorted/3rd/2000
+### AVERAGE ACCURACY
+55.41
+
+hf_checkpoints_Original_Sorted/3rd/3000
+### AVERAGE ACCURACY
+54.76
+
+hf_checkpoints_Original_Sorted/3rd/4000
+### AVERAGE ACCURACY
+55.05
+
+hf_checkpoints_Original_Sorted/3rd/5000
+### AVERAGE ACCURACY
+54.04
+
+hf_checkpoints_Original_Sorted/3rd/6000
+### AVERAGE ACCURACY
+54.17
+
+hf_checkpoints_Original_Sorted/3rd/7000
+### AVERAGE ACCURACY
+53.27
+
+hf_checkpoints_Original_Sorted/3rd/8000
+### AVERAGE ACCURACY
+53.30
+
+hf_checkpoints_Original_Sorted/3rd/9000
+### AVERAGE ACCURACY
+53.71
+
+hf_checkpoint_Original_Sorted/3rd/10000
+### AVERAGE ACCURACY
+53.63
+
+hf_checkpoints_Original_Sorted/4th/1000
+### AVERAGE ACCURACY
+61.67
+
+hf_checkpoints_Original_Sorted/4th/2000
+### AVERAGE ACCURACY
+63.57
+
+hf_checkpoints_Original_Sorted/4th/3000
+### AVERAGE ACCURACY
+65.13
+
+hf_checkpoints_Original_Sorted/4th/4000
+### AVERAGE ACCURACY
+66.62
+
+hf_checkpoints_Original_Sorted/4th/5000
+### AVERAGE ACCURACY
+65.12
+
+hf_checkpoints_Original_Sorted/4th/6000
+### AVERAGE ACCURACY
+67.04
+
+hf_checkpoints_Original_Sorted/4th/7000
+### AVERAGE ACCURACY
+66.03
+
+hf_checkpoints_Original_Sorted/4th/8000
+### AVERAGE ACCURACY
+64.37
+
+hf_checkpoints_Original_Sorted/4th/9000
+### AVERAGE ACCURACY
+65.45
+
+hf_checkpoint_Original_Sorted/4th/10000
+### AVERAGE ACCURACY
+63.41
+

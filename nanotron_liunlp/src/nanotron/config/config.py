@@ -108,6 +108,7 @@ class PretrainDatasetsArgs:
     dataset_processing_num_proc_per_process: Optional[int] = 1
     dataset_overwrite_cache: Optional[bool] = False
     text_column_name: Optional[str] = None
+    filter_args: Optional[dict] = None
 
     def __post_init__(self):
         if self.text_column_name is None:
@@ -343,15 +344,6 @@ class ModelArgs:
         if isinstance(self.init_method, HyperCloningInit):
             if not isinstance(self.model_config, LlamaConfig):
                 raise ValueError("HyperCloning initialization is currently only supported for the Llama architecture")
-
-            if (
-                self.model_config.tie_word_embeddings
-                and self.model_config.lm_head_normalization_factor
-                != self.init_method.embedding_dimension_cloning_factor
-            ):
-                raise ValueError(
-                    f"lm_head_normalization_factor ({self.model_config.lm_head_normalization_factor}) must match embedding_dimension_cloning_factor ({self.init_method.embedding_dimension_cloning_factor}) when tie_word_embeddings is `true`"
-                )
 
         # if self.model_config.max_position_embeddings is None:
         #     self.model_config.max_position_embeddings = 0

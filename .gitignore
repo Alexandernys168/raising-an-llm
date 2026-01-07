@@ -1,0 +1,85 @@
+# Cache directories
+.cache/
+**/.cache/
+__pycache__/
+**/__pycache__/
+.pytest_cache/
+.ache/
+**/.ache/
+
+# Python
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Data files
+*.csv
+*.jsonl
+*.txt
+!results.txt
+!requirements.txt
+*.parquet
+*.arrow
+
+# Model checkpoints and weights
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Shell history
+.bash_history
+.zsh_history
+
+# Backup files
+*.bak
+*_old.py
+experiments/.backup/
+experiments/output/
+
+# Data directories
+data/*
+data/babylm/*
+data/tokenizer_train/*
+data/evaluation/*
+!data/*/.gitkeep
+
+# Tokenizer outputs
+tokenizer/artifacts/*
+tokenizer/reports/*
+!tokenizer/*/gitkeep
+
+# Training runs and checkpoints (should NOT be in git!)
+experiments/train/runs/
+**/checkpoint-*/
+**/runs/
+checkpoints/
+
+# V-envs
+venv/
+
+# BabyLM data
+text_data.zip
+text_data/
+
+# Environment variables
+env.list
+
+# Logs
+tb_logs/
+wandb/
